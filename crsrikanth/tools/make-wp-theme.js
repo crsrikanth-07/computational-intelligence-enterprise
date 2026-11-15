@@ -224,7 +224,7 @@ add_action( 'admin_post_crs_form', 'crs_handle_form' );
  * their children, about, contact) if they do not exist. Existing pages, posts and the front-page setting are untouched.
  */
 add_action( 'init', function () {
-	$release = '2026-11-songs';
+	$release = '2026-11-wave';
 	if ( get_option( 'crs_pages_version' ) === $release || get_transient( 'crs_pages_lock' ) ) { return; }
 	set_transient( 'crs_pages_lock', 1, 60 );
 	$create = array(
@@ -234,6 +234,7 @@ add_action( 'init', function () {
 		array( '', 'innovations', 'Innovations' ),
 		array( 'innovations', 'cutti-studio', 'CuTTI Studio' ),
 		array( 'innovations', 'cutti-score', 'CuTTI Score' ),
+		array( 'innovations', 'cutti-wave', 'CuTTI Wave' ),
 		array( '', 'recognition', 'Recognition' ),
 		array( 'recognition', 'radio-charts', 'Radio & Charts' ),
 		array( 'recognition', 'press', 'Press & Media' ),

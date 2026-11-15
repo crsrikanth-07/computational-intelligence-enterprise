@@ -55,4 +55,24 @@ const studioViz = `<svg viewBox="0 0 640 400" role="img" aria-labelledby="st-t">
   ${[150, 210, 290, 370, 450, 530].map(x => `<path d="M${x - 2} 100V380" stroke="#8FE0D3" stroke-opacity=".25" stroke-dasharray="2 4"/>`).join('')}
 </svg>`;
 
-module.exports = { music, words, tech, scoreViz, studioViz };
+// CuTTI Wave: a wavetable, frame by frame, from a sine to a bright saw
+const waveViz = (() => {
+  const frames = 9, pts = 48;
+  const wave = (k, x) => { const t = k / (frames - 1), ph = x * Math.PI * 2; let saw = 0; for (let h = 1; h <= 7; h++) saw += Math.sin(h * ph) / h; return (1 - t) * Math.sin(ph) + t * saw * 0.62; };
+  const paths = Array.from({ length: frames }, (_, k) => {
+    const ox = 70 + k * 26, oy = 300 - k * 22, w = 360, h = 70;
+    const d = Array.from({ length: pts + 1 }, (_, i) => { const x = i / pts; return `${i ? 'L' : 'M'}${(ox + x * w).toFixed(1)} ${(oy - wave(k, x) * h).toFixed(1)}`; }).join('');
+    const hl = k === 5;
+    return `<path d="${d}" fill="none" stroke="${hl ? '#C9A6FF' : '#8FE0D3'}" stroke-opacity="${hl ? 1 : 0.25 + k * 0.05}" stroke-width="${hl ? 3 : 1.6}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 640 400" role="img" aria-labelledby="wv-t">
+  <title id="wv-t">Illustration: a wavetable shown as a stack of waveforms, morphing from a sine wave to a bright saw-like wave</title>
+  <rect width="640" height="400" fill="#141433"/>
+  <text x="40" y="44" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#A49D90">WAVETABLE · FRAME 6 OF 9</text>
+  ${paths}
+  <path d="M70 300L278 124" stroke="#F2EBDD" stroke-opacity=".12" stroke-dasharray="3 5"/>
+  ${['Position', 'Warp', 'Unison', 'Filter'].map((t, i) => `<circle cx="${110 + i * 140}" cy="356" r="16" fill="none" stroke="#8FE0D3" stroke-opacity=".5" stroke-width="2"/><path d="M${110 + i * 140} 356l${[8, -6, 9, 4][i]} ${[-12, -14, -10, -15][i]}" stroke="#C9A6FF" stroke-width="2.4" stroke-linecap="round"/><text x="${132 + i * 140}" y="361" font-family="Inter, sans-serif" font-size="11" fill="#CFC7B8">${t}</text>`).join('')}
+</svg>`;
+})();
+
+module.exports = { music, words, tech, scoreViz, studioViz, waveViz };

@@ -1,8 +1,8 @@
 {
  "_note": "Source: the creator's own description of CuTTI (November 2026). Both tools are in private beta: access is by request, at a special beta price. Nothing here claims partnerships or measured accuracy.",
- "intro": "CuTTI is a pair of tools built by CR Srikanth for his own composing, with SVLS LABS LLP. They do not replace the composer. They take on the drudgery between an idea and a session you can work in, so more of the time goes into the music itself.",
+ "intro": "CuTTI is a set of tools built by CR Srikanth for his own composing, with SVLS LABS LLP. They do not replace the composer. They take on the drudgery between an idea and a session you can work in, so more of the time goes into the music itself.",
  "quote": "They don’t replace the composer. They take on the drudgery between an idea and a session I can work in, so more of my time goes into the music itself.",
- "status": "Status: both tools are in private beta. Access is by request, at a special beta price, from the Shop.",
+ "status": "Status: CuTTI Studio and CuTTI Score are in private beta, with access by request at a special beta price from the Shop. CuTTI Wave is a private beta for the composer’s own projects: not for sale and not available for download.",
  "trademarks": "Logic Pro is a trademark of Apple Inc.; Cubase, Nuendo, WaveLab and Dorico are trademarks of Steinberg Media Technologies GmbH; Digital Performer is a trademark of MOTU, Inc. CuTTI is an independent project and is not affiliated with, endorsed by or a partner of these companies.",
  "principles": [
   "The composer stays in charge. CuTTI suggests and prepares; the composer decides.",
@@ -88,5 +88,46 @@
   ],
   "note": "Beta means the tools are still changing: features will move, some things will break, and support is by email from the composer himself. Access codes are personal and not for sharing. CuTTI Studio runs on the Mac, with Logic Pro, Cubase, Nuendo or Digital Performer; CuTTI Score is a desktop app.",
   "cta": "Request beta access"
+ },
+ "wave": {
+  "lead": "A wavetable synth built for the composer’s own work, inside his own DAWs.",
+  "intro": "CuTTI Wave is the sound-design part of CuTTI, the composition assistant. It is a native wavetable synthesizer for Mac that runs as a plug-in in Cubase, Nuendo, Logic Pro and Digital Performer, so a bass, a pad or a lead can be shaped without leaving the song in progress. Every factory sound comes with a short note on how it is made, so the synth teaches as well as plays.",
+  "version": "beta 0.2",
+  "features": [
+   {
+    "title": "Sound",
+    "text": "Two wavetable oscillators with up to 16 unison voices each, plus a sub and a noise oscillator. 40 built-in wavetables, 15 ways to bend a wave, and 32 voices."
+   },
+   {
+    "title": "Filters",
+    "text": "Two filters with 20 filter types, such as ladder, comb, formant, phaser and flanger, run in a row, side by side or per oscillator."
+   },
+   {
+    "title": "Movement",
+    "text": "A 32-slot modulation matrix, 8 nameable macro knobs, 10 LFOs you can draw by hand, and 4 envelopes. It responds to velocity, aftertouch and MPE. Drag any modulator onto any knob."
+   },
+   {
+    "title": "Effects",
+    "text": "A 12-slot rack you can reorder: distortion, compressor, chorus, flanger, phaser, delay, reverb, EQ, filter and more."
+   },
+   {
+    "title": "Sounds",
+    "text": "61 factory presets across bass, lead, pad, pluck, keys, bells, textures and effects, including the Kick Bass family: basses that hit like a kick drum, made for modern film and trap production."
+   },
+   {
+    "title": "Built to measure",
+    "text": "In tune to a tiny fraction of a cent, clean at high notes, and identical whatever buffer size the DAW uses. Checked with Apple’s and Steinberg’s own plug-in validators."
+   }
+  ],
+  "next": [
+   "A third oscillator",
+   "A Punch section: click layer, transient shaper and two-step pitch drop",
+   "A much larger preset library",
+   "A wavetable editor that turns the composer’s own audio into wavetables",
+   "Sample and granular oscillators"
+  ],
+  "statusText": "Private beta, made for the composer’s own projects and tested in his own sessions. Not for sale and not available for download.",
+  "requirements": "Mac with Apple silicon, macOS 13 or later. Audio Unit and VST3.",
+  "trademarks": "Audio Unit is a trademark of Apple Inc.; VST is a trademark of Steinberg Media Technologies GmbH."
  }
 }

@@ -22,6 +22,7 @@ Appearance -> Themes -> Add New -> Upload Theme -> `crsrikanth.zip` -> Install (
 | `/contact/` | `page-contact.php` |
 | `/innovations/cutti-score/` | `page-innovations-cutti-score.php` |
 | `/innovations/cutti-studio/` | `page-innovations-cutti-studio.php` |
+| `/innovations/cutti-wave/` | `page-innovations-cutti-wave.php` |
 | `/innovations/` | `page-innovations.php` |
 | `/music/another-day/` | `page-music-another-day.php` |
 | `/music/beneath-the-last-autumn-moon/` | `page-music-beneath-the-last-autumn-moon.php` |

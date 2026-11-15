@@ -8,6 +8,7 @@ This is the personal website of CR Srikanth: music, books and stories, CuTTI inn
 - `src/` holds the page shell, components and pages (`lib.js`, `pages.js`, `art.js`) and the builder (`build.js`).
 - `site/` is the generated website. `site/assets` (CSS, JS, artwork, covers, video) is maintained by hand and is not generated.
 - `tools/make-wp-theme.js` turns `site/` into the WordPress theme in `wordpress-theme/crsrikanth/`.
+- CuTTI Wave (`/innovations/cutti-wave/`): text in `content/innovations.json` → `wave`. To show screens from the synth, save them as `site/assets/img/cutti-wave-sound.webp` and `site/assets/img/cutti-wave-modulation.webp`; the page adds them automatically on the next build.
 - `VERIFICATION.md` lists what is verified, what is artist-reported, and what is still needed.
 
 ## Adding new work
