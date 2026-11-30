@@ -315,6 +315,22 @@ add_filter( 'robots_txt', function ( $output ) { return rtrim( (string) $output 
 // Yoast's second copy is switched off (it repeated old wording). Yoast's XML sitemaps stay on.
 add_filter( 'wpseo_frontend_presenters', '__return_empty_array' );
 add_filter( 'wpseo_debug_markers', '__return_false' );
+// Author archives (/author/<name>/) only repeat the blog posts, so search engines are asked to skip them and
+// they leave the sitemap. The single robots tag that WordPress and Yoast print is switched to noindex there.
+add_filter( 'wp_robots', function ( $robots ) {
+	if ( is_author() ) {
+		unset( $robots['index'] );
+		$robots['noindex'] = true;
+		$robots['follow']  = true;
+	}
+	return $robots;
+}, 99999 );
+add_action( 'template_redirect', function () {
+	if ( is_author() && ! headers_sent() ) {
+		header( 'X-Robots-Tag: noindex, follow' );
+	}
+} );
+add_filter( 'wpseo_sitemap_exclude_author', '__return_empty_array' );
 // Pages that now redirect elsewhere are left out of the sitemap.
 add_filter( 'wpseo_exclude_from_sitemap_by_post_ids', function ( $ids ) {
 	foreach ( array( 'vs-pop-composer', 'podcast' ) as $old ) {

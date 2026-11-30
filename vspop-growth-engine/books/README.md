@@ -45,6 +45,7 @@ Results: WordPress → **Settings → Book Landing** shows views and store click
 2. **Bing Webmaster Tools**: import the site from Search Console (one click).
 3. **Author profiles**, all free and all linking back to crsrikanth.com: Amazon Author Central, Goodreads Author Program, BookBub author profile.
 4. **Reviews from real readers.** Never paid or swapped (Amazon removes them).
+5. **Author archives hidden from search (30 November 2026):** the theme marks `/author/…` pages "noindex, follow" and removes the author sitemap, because those pages only repeat the blog posts.
 
 Expect SEO to work slowly: weeks to be indexed, months to bring steady visitors. It mainly helps people who already search for the author's name or a book title, plus a trickle from topic searches.
 
