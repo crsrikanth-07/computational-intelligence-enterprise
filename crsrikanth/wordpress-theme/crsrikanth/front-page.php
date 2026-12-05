@@ -24,7 +24,7 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cinzel:wght@400;600&family=Archivo:wght@400;500;800;900&family=Manrope:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=ba37de35">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=56924751">
 <link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=d1718c40">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
@@ -53,6 +53,9 @@ $GLOBALS['crs_page_head'] = function () { ?>
     "Recording artist",
     "Author",
     "Music technology developer"
+   ],
+   "award": [
+    "First Place, Writory International Story Contest (September–November 2026 round), for “Souls Festival”"
    ],
    "sameAs": [
     "https://open.spotify.com/artist/16N9BJJPufgA3rnpQ06iSa",
@@ -256,6 +259,15 @@ get_header();
 <div class="wrap">
 <div class="head head--split" data-reveal><div><p class="kicker">Selected milestones</p><h2 id="ms-title" data-mt="18">Achievements You Can <em>Verify</em>.</h2></div><p class="lead">A few dated records, each with its original source.</p></div>
 <div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">5 December 2026</p>
+  <div>
+    <span class="milestone__type">Writing contest</span>
+    <h3>First Place, Writory International Story Contest</h3>
+    <p>“Souls Festival” took first place in the September–November 2026 round, the first round of Writory’s international story contest, scoring 99.23 out of 100. Entries were judged blind against a published rubric, and the round drew writers from 32 countries.</p>
+    <div class="milestone__links"><a class="arrow" href="https://writoryofficial.com/winning-stories" target="_blank" rel="noopener">See the results<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/winning-poem/1134" target="_blank" rel="noopener">Read “Souls Festival”<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/certificate/story-srikanthcr-3092" target="_blank" rel="noopener">Verify the certificate<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+
+  </div>
+</article><article class="milestone" data-reveal>
   <p class="milestone__date">10 October 2026</p>
   <div>
     <span class="milestone__type">Published fiction</span>

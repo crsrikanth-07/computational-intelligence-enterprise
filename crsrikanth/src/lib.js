@@ -14,6 +14,7 @@ const NAV = [['/', 'Home'], ['/music/', 'Music'], ['/books/', 'Books &amp; Stori
 const PERSON = {
   '@type': 'Person', '@id': SITE + '/#person', name: 'CR Srikanth', alternateName: 'Ravi Chandra Srikanth Cherukupalli', url: SITE + '/',
   jobTitle: ['Composer', 'Recording artist', 'Author', 'Music technology developer'],
+  award: ['First Place, Writory International Story Contest (September–November 2026 round), for “Souls Festival”'],
   sameAs: ['https://open.spotify.com/artist/16N9BJJPufgA3rnpQ06iSa', 'https://open.spotify.com/artist/7omxXdWFGzNjA4FyjVn6oH', 'https://soundcloud.com/srikanth-rc-cherukupalli', 'https://music.apple.com/us/artist/cr-srikanth/1763874820', 'https://imslp.org/wiki/Category:CR,_Srikanth', 'https://www.youtube.com/@CRSrikanthSymphonicResonance', 'https://crsrikanthsymphoicresonance.bandcamp.com/', 'https://www.instagram.com/crsrikanth_creator_vspop/'],
 };
 
@@ -209,7 +210,7 @@ const milestone = m => `<article class="milestone" data-reveal>
     <span class="milestone__type">${m.type}</span>
     <h3>${tm(m.title)}</h3>
     <p>${m.text}</p>
-    ${m.url ? arrow(m.url, m.cta || 'See the source', /^https?:/.test(m.url)) : ''}
+    ${m.links ? `<div class="milestone__links">${m.url ? arrow(m.url, m.cta || 'See the source', /^https?:/.test(m.url)) : ''}${m.links.map(l => arrow(l.url, l.label, /^https?:/.test(l.url))).join('')}</div>` : (m.url ? arrow(m.url, m.cta || 'See the source', /^https?:/.test(m.url)) : '')}
     ${m.img ? `<figure class="milestone__img"><img src="/assets/img/${m.img}" alt="${esc(m.imgAlt || '')}" loading="lazy" width="600" height="776"></figure>` : ''}
   </div>
 </article>`;

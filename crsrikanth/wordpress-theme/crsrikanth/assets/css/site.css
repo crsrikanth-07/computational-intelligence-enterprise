@@ -558,3 +558,5 @@ select.input option { background: var(--night); }
 .wave-shot { margin: 0 0 40px; }
 .wave-shot img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--rule); }
 .wave-shot figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
+
+.milestone__links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 4px; }

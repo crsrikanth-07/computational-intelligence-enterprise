@@ -2,6 +2,26 @@
  "_note": "Recognition data, checked 7 Nov 2026. verified=true means a public source is linked; false means artist-reported and awaiting a source (see VERIFICATION.md).",
  "milestones": [
   {
+   "date": "5 December 2026",
+   "type": "Writing contest",
+   "title": "First Place, Writory International Story Contest",
+   "text": "“Souls Festival” took first place in the September–November 2026 round, the first round of Writory’s international story contest, scoring 99.23 out of 100. Entries were judged blind against a published rubric, and the round drew writers from 32 countries.",
+   "url": "https://writoryofficial.com/winning-stories",
+   "cta": "See the results",
+   "links": [
+    {
+     "url": "https://writoryofficial.com/winning-poem/1134",
+     "label": "Read “Souls Festival”"
+    },
+    {
+     "url": "https://writoryofficial.com/certificate/story-srikanthcr-3092",
+     "label": "Verify the certificate"
+    }
+   ],
+   "verified": true,
+   "home": true
+  },
+  {
    "date": "21 October 2026",
    "type": "Book",
    "title": "Tales from Bellavere and Lindenfeld",
