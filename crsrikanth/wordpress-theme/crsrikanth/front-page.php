@@ -24,8 +24,8 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cinzel:wght@400;600&family=Archivo:wght@400;500;800;900&family=Manrope:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=56924751">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=d1718c40">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=0b760e38">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=dbd34db6">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
 {
@@ -219,7 +219,7 @@ get_header();
 <section class="section section--paper" id="read" aria-labelledby="read-title">
 <div class="wrap">
 <div class="head head--split" data-reveal><div><p class="kicker">Selected works · Literature</p><h2 id="read-title" data-mt="18">Stories of Memory, Place and the <em>Human Condition</em>.</h2></div><p class="lead">Short fiction published by independent literary magazines, and books from imagined towns, theatres and inherited histories.</p></div>
-<div class="pubs"><article class="pub" data-reveal><p class="pub__outlet">The Hamilton Stone Review</p><h3 class="pub__title">Wheat for the Living</h3><p class="pub__meta">Issue 54 · Spring 2026</p><p class="pub__text">In the small Bulgarian town of Belogradets, Yavor Velev grows up between a family that lives for appearances and one that keeps score, and slowly learns that being useful, or admired, is not the same as being worth something.</p><div class="btn-row"><a class="btn btn--ink" href="https://www.hamiltonstone.org/hsr54prose.html#srikanth" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span></a></div></article><article class="pub" data-reveal><p class="pub__outlet">Half and One</p><h3 class="pub__title">The Attic Record</h3><p class="pub__meta">Fiction · 10 October 2026</p><p class="pub__text">Lindenfeld, August 1958. Sent to the attic for a tablecloth, a seven-year-old finds an old gramophone and listens alone to Haydn’s “Emperor” Quartet. Decades later, after his mother’s funeral, he learns what that afternoon meant to her.</p><div class="btn-row"><a class="btn btn--ink" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span></a></div></article></div>
+<div class="pubs"><article class="pub" data-reveal><p class="pub__outlet">The Hamilton Stone Review</p><h3 class="pub__title">Wheat for the Living</h3><p class="pub__meta">Issue 54 · Spring 2026</p><p class="pub__text">In the small Bulgarian town of Belogradets, Yavor Velev grows up between a family that lives for appearances and one that keeps score, and slowly learns that being useful, or admired, is not the same as being worth something.</p><div class="btn-row"><a class="btn btn--ink" href="https://www.hamiltonstone.org/hsr54prose.html#srikanth" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span></a></div></article><article class="pub" data-reveal><p class="pub__outlet">Half and One</p><h3 class="pub__title">The Attic Record</h3><p class="pub__meta">Fiction · 10 October 2026</p><p class="pub__honour">Nominated for the 2026 Pushcart Prize</p><p class="pub__text">Lindenfeld, August 1958. Sent to the attic for a tablecloth, a seven-year-old finds an old gramophone and listens alone to Haydn’s “Emperor” Quartet. Decades later, after his mother’s funeral, he learns what that afternoon meant to her.</p><div class="btn-row"><a class="btn btn--ink" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span></a></div></article></div>
 <div class="books" data-mt="70"><article class="book" data-reveal>
   <div class="book__cover"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/covers/tales-from-bellavere-and-lindenfeld.jpg" alt="Cover of Tales from Bellavere and Lindenfeld" loading="lazy" width="400" height="600"></div>
   <div>
@@ -259,6 +259,15 @@ get_header();
 <div class="wrap">
 <div class="head head--split" data-reveal><div><p class="kicker">Selected milestones</p><h2 id="ms-title" data-mt="18">Achievements You Can <em>Verify</em>.</h2></div><p class="lead">A few dated records, each with its original source.</p></div>
 <div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">December 2026</p>
+  <div>
+    <span class="milestone__type">Nomination</span>
+    <h3>Nominated for the Pushcart Prize</h3>
+    <p>“The Attic Record”, first published in Half and One on 10 October 2026, was chosen by the magazine’s editorial and design teams as one of its six nominations for the Pushcart Prize: Best of the Small Presses, the annual anthology of work from small presses, published since 1976.</p>
+    <a class="arrow" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article><article class="milestone" data-reveal>
   <p class="milestone__date">5 December 2026</p>
   <div>
     <span class="milestone__type">Writing contest</span>

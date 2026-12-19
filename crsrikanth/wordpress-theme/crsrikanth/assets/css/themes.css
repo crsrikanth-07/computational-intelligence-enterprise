@@ -587,3 +587,4 @@ html[data-theme="modernist"] .shelf--music .shelf__item { color: #111111; }
 html[data-theme="modernist"] .shelf--music .shelf__item img { border: 2px solid #111111; }
 html[data-theme="modernist"] .song-facts dt { color: #111111; }
 html[data-theme="modernist"] .song-facts { color: #3D3A33; }
+html[data-theme="modernist"] .pub__honour { color: #A63F00; }

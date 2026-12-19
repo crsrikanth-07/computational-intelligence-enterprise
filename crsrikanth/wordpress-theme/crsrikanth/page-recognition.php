@@ -25,8 +25,8 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cinzel:wght@400;600&family=Archivo:wght@400;500;800;900&family=Manrope:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=56924751">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=d1718c40">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=0b760e38">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=dbd34db6">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
 {
@@ -90,6 +90,15 @@ get_header();
 <section class="section " id="timeline" aria-labelledby="timeline-title">
 <div class="wrap">
 <h2 class="visually-hidden" id="timeline-title">Timeline</h2><div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">December 2026</p>
+  <div>
+    <span class="milestone__type">Nomination</span>
+    <h3>Nominated for the Pushcart Prize</h3>
+    <p>“The Attic Record”, first published in Half and One on 10 October 2026, was chosen by the magazine’s editorial and design teams as one of its six nominations for the Pushcart Prize: Best of the Small Presses, the annual anthology of work from small presses, published since 1976.</p>
+    <a class="arrow" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article><article class="milestone" data-reveal>
   <p class="milestone__date">5 December 2026</p>
   <div>
     <span class="milestone__type">Writing contest</span>
