@@ -408,7 +408,7 @@ select.input option { background: var(--night); }
 .form__msg.ok { color: #8FD3A8; } .form__msg.err { color: #F2A38B; }
 .form__fine { font-size: 13px; color: var(--muted); }
 .hp { position: absolute; left: -9999px; }
-.reasons { display: grid; gap: 0; border-top: 1px solid var(--rule); }
+.reasons { display: grid; gap: 0; border-top: 1px solid var(--rule); list-style: none; margin: 0; padding: 0; }
 .reasons li { padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .reasons b { display: block; font: 600 22px/1.25 var(--serif); }
 .reasons span { font-size: 15px; color: var(--ivory-2); }
