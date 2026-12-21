@@ -2,6 +2,15 @@
  "_note": "Literary works. Every entry was checked against the listed source on 7 Nov 2026. To add a book: copy an entry, put the cover in site/assets/covers/, run the build.",
  "publications": [
   {
+   "title": "Snakes in the Backyard",
+   "outlet": "The Thieving Magpie",
+   "issue": "Issue 36 · Winter 2026/27 · 21 December 2026",
+   "kind": "Short fiction, independently published",
+   "text": "The morning after Petar Petkov’s funeral, Mara cuts the last loaf into four pieces for the three of them who are left. Widowed, with two children, she keeps the house going on washing, mending and grain wages, while the better-off Velevs come up from Bellavere with a parcel of sugar and a blue coat.",
+   "url": "https://thievingmagpie.org/cr-srikanth-fiction/",
+   "verified": true
+  },
+  {
    "title": "Wheat for the Living",
    "outlet": "The Hamilton Stone Review",
    "issue": "Issue 54 · Spring 2026",

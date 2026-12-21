@@ -26,6 +26,7 @@ const home = page({ path: '/', title: 'CR Srikanth | Composer, Author, Innovator
       <a class="btn btn--gold" href="#worlds">Explore the creative world</a>
       <a class="btn btn--ghost" href="/innovations/">Discover the innovations</a>
     </div>
+    ${rec.news && rec.news.length ? `<section class="news" aria-label="News"><p class="news__label">News</p><ul class="news__list">${rec.news.map(n => `<li>${n.text} ${n.url ? `<a href="${n.url}"${/^https?:/.test(n.url) ? ' target="_blank" rel="noopener"' : ''}>${n.cta || 'More'}${/^https?:/.test(n.url) ? EXT : ''}</a>` : ''}</li>`).join('')}</ul></section>` : ''}
   </div>
   <a class="hero__scroll" href="#intro">Scroll<i></i></a>
 </section>

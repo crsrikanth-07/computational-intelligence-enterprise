@@ -588,3 +588,8 @@ html[data-theme="modernist"] .shelf--music .shelf__item img { border: 2px solid 
 html[data-theme="modernist"] .song-facts dt { color: #111111; }
 html[data-theme="modernist"] .song-facts { color: #3D3A33; }
 html[data-theme="modernist"] .pub__honour { color: #A63F00; }
+/* Modernist: home news strip */
+html[data-theme="modernist"] .news { background: #C9EE55; border: 2px solid #111111; color: #111111; }
+html[data-theme="modernist"] .news__label { color: #111111; }
+html[data-theme="modernist"] .news__label::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 10px; background: #FF7A1A; outline: 2px solid #111111; vertical-align: 0; }
+html[data-theme="modernist"] .news__list a { color: #111111; text-decoration: underline; text-decoration-color: #FF7A1A; text-decoration-thickness: 2px; text-underline-offset: 3px; }

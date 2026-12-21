@@ -6,6 +6,7 @@ Checked on 7 November 2026 against public sources. **Verified** means the site l
 
 - **Fiction**
   - "Wheat for the Living", The Hamilton Stone Review, Issue 54, Spring 2026.
+  - "Snakes in the Backyard", The Thieving Magpie, Issue 36, Winter 2026/27, published 21 December 2026 (checked on the magazine's page the same day).
   - "The Attic Record", Half and One, 10 October 2026, illustrated by Yibeni Tungoe.
 - **Books** (covers are from the retailers)
   - *Tales from Bellavere and Lindenfeld*, 21 October 2026, ebook ISBN 9798237466799 and paperback ISBN 9798237110791.
