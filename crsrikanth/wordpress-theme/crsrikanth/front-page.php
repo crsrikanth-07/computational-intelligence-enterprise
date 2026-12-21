@@ -24,7 +24,7 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cinzel:wght@400;600&family=Archivo:wght@400;500;800;900&family=Manrope:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=eb0a7549">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=586a4cb9">
 <link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=df857e26">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
@@ -88,7 +88,7 @@ get_header();
       <a class="btn btn--gold" href="#worlds">Explore the creative world</a>
       <a class="btn btn--ghost" href="/innovations/">Discover the innovations</a>
     </div>
-    <section class="news" aria-label="News"><p class="news__label">News</p><ul class="news__list"><li>“Snakes in the Backyard” is out now in The Thieving Magpie, Issue 36. <a href="https://thievingmagpie.org/cr-srikanth-fiction/" target="_blank" rel="noopener">Read it<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>“The Attic Record” has been nominated for the 2026 Pushcart Prize. <a href="/recognition/">Details</a></li></ul></section>
+    <section class="news" aria-label="News"><p class="news__label">News</p><ul class="news__list"><li>“Snakes in the Backyard” is out now in The Thieving Magpie, Issue 36. <a href="https://thievingmagpie.org/cr-srikanth-fiction/" target="_blank" rel="noopener">Read it<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>“The Attic Record” has been nominated for the 2026 Pushcart Prize. <a href="/recognition/">Details</a></li><li>CuTTI Wave, the synth, is planned for general sale in early 2027. <a href="/innovations/cutti-wave/">Details</a></li></ul></section>
   </div>
   <a class="hero__scroll" href="#intro">Scroll<i></i></a>
 </section>

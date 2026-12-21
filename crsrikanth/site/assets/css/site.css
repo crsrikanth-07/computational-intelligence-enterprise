@@ -572,3 +572,16 @@ select.input option { background: var(--night); }
 .news__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 15px; line-height: 1.5; }
 .news__list a { font-weight: 700; white-space: nowrap; }
 .release__link, .book__link { overflow-wrap: anywhere; }
+/* Keep the News box on the first screen on laptops and phones */
+@media (max-height: 920px) {
+  .hero__in:has(.news) { padding-top: 92px; padding-bottom: 100px; }
+  .hero__in:has(.news) .hero__line { margin-top: 22px; }
+  .hero__in:has(.news) .btn-row { margin-top: 24px; }
+  .hero__in:has(.news) .news { margin-top: 22px; }
+}
+@media (max-width: 600px) {
+  .hero__in:has(.news) .hero__roles { margin-top: 18px; }
+  .hero__in:has(.news) .hero__sub { margin-top: 12px; }
+  .news { padding: 12px 14px; }
+  .news__list { font-size: 14px; }
+}

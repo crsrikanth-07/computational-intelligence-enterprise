@@ -2,7 +2,7 @@
  "_note": "Source: the creator's own description of CuTTI (November 2026). Both tools are in private beta: access is by request, at a special beta price. Nothing here claims partnerships or measured accuracy.",
  "intro": "CuTTI is a set of tools built by CR Srikanth for his own composing, with SVLS LABS LLP. They do not replace the composer. They take on the drudgery between an idea and a session you can work in, so more of the time goes into the music itself.",
  "quote": "They don’t replace the composer. They take on the drudgery between an idea and a session I can work in, so more of my time goes into the music itself.",
- "status": "Status: CuTTI Studio and CuTTI Score are in private beta, with access by request at a special beta price from the Shop. CuTTI Wave is a private beta for the composer’s own projects: not for sale and not available for download.",
+ "status": "Status: CuTTI Studio and CuTTI Score are in private beta, with access by request at a special beta price from the Shop. CuTTI Wave is a private beta for the composer’s own records, planned for general sale in early 2027.",
  "trademarks": "Logic Pro is a trademark of Apple Inc.; Cubase, Nuendo, WaveLab and Dorico are trademarks of Steinberg Media Technologies GmbH; Digital Performer is a trademark of MOTU, Inc. CuTTI is an independent project and is not affiliated with, endorsed by or a partner of these companies.",
  "principles": [
   "The composer stays in charge. CuTTI suggests and prepares; the composer decides.",
@@ -24,7 +24,7 @@
    },
    {
     "title": "From a score to a song",
-    "text": "Reads a score as a PDF, a photo or MusicXML, keeps the melody note for note, fits chords to it and arranges a band around it, following the score’s own bar lengths and repeats."
+    "text": "Reads a score as a PDF, a photo or MusicXML, keeps the melody note for note, fits chords to it and arranges a band around it, following the score’s own bar lengths and repeats. It can start from just a few chosen pages or bars, and grows the song in a style the composer names, such as pop, dancehall or rock."
    },
    {
     "title": "Learns from the composer’s templates",
@@ -36,7 +36,7 @@
    },
    {
     "title": "Mix and master",
-    "text": "Sets a starting mix on the composer’s own arrangements and masters through WaveLab."
+    "text": "Sets a starting mix on the composer’s own arrangements and masters through WaveLab. A song mixed this way has gone on to its final master."
    },
    {
     "title": "Dorico loop",
@@ -48,11 +48,11 @@
  "score": {
   "lead": "A desktop app that turns printed music into scores to edit, play and use: from PDFs, scans and phone photos, and from recordings too.",
   "workflows": "Scan Score reads PDFs and scanned pages. Photo Score straightens a phone photo of a page and corrects its lighting. Audio Score turns a recording or a live performance into notation. In every case the result is a score that can be reviewed, edited, played and exported.",
-  "statusText": "CuTTI Score is built around the composer’s own work and is now in private beta: a small number of people can use it, by request, at a special beta price. It works hand in hand with CuTTI Studio: a score corrected here becomes a song in the DAW with one line.",
+  "statusText": "CuTTI Score is built around the composer’s own work and is now in private beta: a small number of people can use it, by request, at a special beta price. In December 2026 the first preview copy, version 0.9.9, went to a researcher outside the studio; it runs on Mac with Apple silicon and macOS 14 or later. It works hand in hand with CuTTI Studio: a score corrected here becomes a song in the DAW with one line.",
   "features": [
    {
     "title": "Reads printed music",
-    "text": "From PDFs, scans and phone photos: it straightens the page, corrects the lighting, and recognises clefs, keys, meters, notes, rests, chords, ties, slurs, dynamics and repeats."
+    "text": "From PDFs, scans and phone photos: it straightens the page, corrects the lighting, and recognises clefs, keys, meters, notes, rests, chords, ties, slurs, dynamics and repeats, and now also lyrics, accents, grace notes, tempo marks and key changes within a line."
    },
    {
     "title": "Shows what it is unsure about",
@@ -92,7 +92,7 @@
  "wave": {
   "lead": "A wavetable synth built for the composer’s own work, inside his own DAWs.",
   "intro": "CuTTI Wave is the sound-design part of CuTTI, the composition assistant. It is a native wavetable synthesizer for Mac that runs as a plug-in in Cubase, Nuendo, Logic Pro and Digital Performer, so a bass, a pad or a lead can be shaped without leaving the song in progress. Every factory sound comes with a short note on how it is made, so the synth teaches as well as plays.",
-  "version": "beta 0.2",
+  "version": "0.5.6",
   "features": [
    {
     "title": "Sound",
@@ -126,8 +126,26 @@
    "A wavetable editor that turns the composer’s own audio into wavetables",
    "Sample and granular oscillators"
   ],
-  "statusText": "Private beta, made for the composer’s own projects and tested in his own sessions. Not for sale and not available for download.",
+  "statusText": "Private beta, built for the composer’s own records; it now plays the lead line in every song CuTTI makes. CuTTI Wave is planned to go on general sale in early 2027, the first CuTTI tool to do so. Until then it is not available for download.",
   "requirements": "Mac with Apple silicon, macOS 13 or later. Audio Unit and VST3.",
   "trademarks": "Audio Unit is a trademark of Apple Inc.; VST is a trademark of Steinberg Media Technologies GmbH."
- }
+ },
+ "updates": [
+  {
+   "date": "December 2026",
+   "type": "CuTTI Score",
+   "title": "CuTTI Score 0.9.9: the first preview copy goes to an outside tester",
+   "text": "CuTTI Score now also reads lyrics, accents, grace notes, tempo marks and key changes within a line. This month the first preview copy left the studio, for a researcher outside it. It runs on Mac with Apple silicon and macOS 14 or later.",
+   "url": "/innovations/cutti-score/",
+   "cta": "About CuTTI Score"
+  },
+  {
+   "date": "December 2026",
+   "type": "CuTTI Wave",
+   "title": "CuTTI Wave is planned for general sale in early 2027",
+   "text": "CuTTI Wave, the wavetable synth built for the composer’s own records, now plays the lead line in every song CuTTI makes. Version 0.5.6 expands its unison, filters, modulation and wave-shaping. It is planned to go on general sale in early 2027, the first CuTTI tool to do so.",
+   "url": "/innovations/cutti-wave/",
+   "cta": "About CuTTI Wave"
+  }
+ ]
 }

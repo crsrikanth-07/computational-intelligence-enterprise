@@ -25,7 +25,7 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Cinzel:wght@400;600&family=Archivo:wght@400;500;800;900&family=Manrope:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=eb0a7549">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=586a4cb9">
 <link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=df857e26">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
@@ -92,6 +92,29 @@ get_header();
 <blockquote class="quote" data-reveal>“They don’t replace the composer. They take on the drudgery between an idea and a session I can work in, so more of my time goes into the music itself.”<cite>CR Srikanth</cite></blockquote>
 </div>
 </section>
+<section class="section section--slate" id="updates" aria-labelledby="updates-title">
+<div class="wrap">
+<div class="head " data-reveal><p class="kicker">Updates</p><h2 id="updates-title">What’s New in CuTTI</h2></div><div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">December 2026</p>
+  <div>
+    <span class="milestone__type">CuTTI Score</span>
+    <h3>CuTTI Score 0.9.9: the first preview copy goes to an outside tester</h3>
+    <p>CuTTI Score now also reads lyrics, accents, grace notes, tempo marks and key changes within a line. This month the first preview copy left the studio, for a researcher outside it. It runs on Mac with Apple silicon and macOS 14 or later.</p>
+    <a class="arrow" href="/innovations/cutti-score/">About CuTTI Score<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article><article class="milestone" data-reveal>
+  <p class="milestone__date">December 2026</p>
+  <div>
+    <span class="milestone__type">CuTTI Wave</span>
+    <h3>CuTTI Wave is planned for general sale in early 2027</h3>
+    <p>CuTTI Wave, the wavetable synth built for the composer’s own records, now plays the lead line in every song CuTTI makes. Version 0.5.6 expands its unison, filters, modulation and wave-shaping. It is planned to go on general sale in early 2027, the first CuTTI tool to do so.</p>
+    <a class="arrow" href="/innovations/cutti-wave/">About CuTTI Wave<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article></div>
+</div>
+</section>
 <section class="section tech section--ink" id="studio">
 <div class="wrap">
 <div class="product"><div data-reveal><p class="kicker">CuTTI Studio</p><h2 data-mt="18">From a Prompt to a Musical Arrangement.</h2><p>An idea generator and assistant arranger that builds sessions in the DAW. Describe a song in plain words, or give it a score, and CuTTI Studio plans the song and builds a ready-to-work session in Logic Pro, Cubase, Nuendo or Digital Performer.</p><div class="btn-row"><a class="btn btn--violet" href="/innovations/cutti-studio/">Discover CuTTI Studio</a></div></div><figure class="product__visual" data-reveal><svg viewBox="0 0 640 400" role="img" aria-labelledby="st-t">
@@ -147,7 +170,7 @@ get_header();
 </section>
 <section class="section tech section--slate" id="principles" aria-labelledby="pr-title">
 <div class="wrap">
-<div class="head " data-reveal><p class="kicker">Principles</p><h2 id="pr-title">The Composer Stays in Charge.</h2></div><ol class="principles"><li>The composer stays in charge. CuTTI suggests and prepares; the composer decides.</li><li>Stock instruments and plug-ins only.</li><li>Originality is checked. Every new part is compared against the reference material it learned from, and anything too close is rewritten.</li><li>It runs on the composer’s own Mac. A small local AI model only reads the brief.</li><li>Projects are never overwritten: every build is a new file.</li></ol><div data-mt="40"><p class="status">Status: CuTTI Studio and CuTTI Score are in private beta, with access by request at a special beta price from the Shop. CuTTI Wave is a private beta for the composer’s own projects: not for sale and not available for download.</p></div><p class="small muted" data-mt="40">Logic Pro is a trademark of Apple Inc.; Cubase, Nuendo, WaveLab and Dorico are trademarks of Steinberg Media Technologies GmbH; Digital Performer is a trademark of MOTU, Inc. CuTTI is an independent project and is not affiliated with, endorsed by or a partner of these companies.</p>
+<div class="head " data-reveal><p class="kicker">Principles</p><h2 id="pr-title">The Composer Stays in Charge.</h2></div><ol class="principles"><li>The composer stays in charge. CuTTI suggests and prepares; the composer decides.</li><li>Stock instruments and plug-ins only.</li><li>Originality is checked. Every new part is compared against the reference material it learned from, and anything too close is rewritten.</li><li>It runs on the composer’s own Mac. A small local AI model only reads the brief.</li><li>Projects are never overwritten: every build is a new file.</li></ol><div data-mt="40"><p class="status">Status: CuTTI Studio and CuTTI Score are in private beta, with access by request at a special beta price from the Shop. CuTTI Wave is a private beta for the composer’s own records, planned for general sale in early 2027.</p></div><p class="small muted" data-mt="40">Logic Pro is a trademark of Apple Inc.; Cubase, Nuendo, WaveLab and Dorico are trademarks of Steinberg Media Technologies GmbH; Digital Performer is a trademark of MOTU, Inc. CuTTI is an independent project and is not affiliated with, endorsed by or a partner of these companies.</p>
 </div>
 </section>
 <section class="section finale section--ink" aria-labelledby="finale-title">
