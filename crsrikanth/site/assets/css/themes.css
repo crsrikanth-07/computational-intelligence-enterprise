@@ -670,3 +670,4 @@ html[data-theme="editorial"] .section--ink .btn--violet { background: #F4F1EA; c
 html[data-theme="editorial"] .shop-book { background: #FFFFFF; border: 1px solid var(--rule); border-radius: 2px; box-shadow: none; }
 html[data-theme="editorial"] .shop-rel, html[data-theme="editorial"] .shop-rel img { border-radius: 2px; }
 html[data-theme="editorial"] .wave-shot img { border-radius: 2px; }
+html[data-theme="editorial"] .chart-record__shot figcaption em { color: var(--muted); }
