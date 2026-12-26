@@ -76,3 +76,9 @@ Checked on 7 November 2026 against public sources. **Verified** means the site l
 - No award, partnership or best-seller language.
 - No combined play counts across tracking services.
 - **Older figures from the current site are not repeated:** 180,000+ streams, 10,000+ monthly listeners, 325+ playlists, 6.4 million reach and 100,000+ in-store plays. The public Spotify snapshot on 7 November 2026 showed 5,163 monthly listeners, and that is the figure used.
+
+## 26 December 2026 updates
+
+- **Spotify Local Pulse, San José, Costa Rica (#89):** "Lets Dance (VS Pop™)", new entry, week of 1 January 2026. Record: the artist's screenshot of Spotify Charts (peak 89, streak 1, first entry 1 Jan 2026), shown on /recognition/radio-charts/, and the chart URL https://charts.spotify.com/charts/view/citypulsetrack-sanjose-weekly/2026-01-01 (Spotify login required). This replaces the earlier artist-reported row ("So Lets Dance", "Reported").
+- **2026 Highlights (/recognition/):** each line repeats an entry already on the site, except the Spotify figures (more than 4,000 followers, more than 300,000 total streams), which are artist-reported from Spotify for Artists and are not public. Public profile pages on 26 Dec 2026 showed 6.2K monthly listeners (CR Srikanth) and 1.3K (Ravi Chandra Srikanth Cherukupalli).
+- Not used, because no public source was found: "chosen from 454 entries" (Writory) and "May 2026" for Hamilton Stone Review Issue 54 (the journal itself says Spring 2026).

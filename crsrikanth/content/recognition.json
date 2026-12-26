@@ -181,12 +181,24 @@
    "verified": true
   },
   {
-   "chart": "Spotify Local Pulse · San José, Costa Rica (city chart)",
-   "track": "So Lets Dance (VS Pop™)",
-   "position": "Reported",
-   "date": "January 2026",
-   "source": "Original chart record to be added",
-   "verified": false
+   "chart": "Spotify Charts · Local Pulse, San José, Costa Rica (weekly city chart)",
+   "track": "Lets Dance (VS Pop™)",
+   "position": "#89",
+   "date": "Week of 1 Jan 2026 (new entry)",
+   "url": "https://charts.spotify.com/charts/view/citypulsetrack-sanjose-weekly/2026-01-01",
+   "source": "Spotify Charts (login required)",
+   "verified": true,
+   "record": {
+    "id": "san-jose",
+    "title": "Spotify Local Pulse, San José, Costa Rica: #89",
+    "text": "“Lets Dance (VS Pop™)” entered Spotify’s weekly Local Pulse city chart for San José, Costa Rica, at number 89 in the week of 1 January 2026, as a new entry.",
+    "cta": "View the chart on Spotify (Spotify login required)",
+    "img": "spotify-local-pulse-san-jose-2026-01-01.webp",
+    "w": 760,
+    "h": 1422,
+    "alt": "Spotify Charts on a phone, Costa Rica: Lets Dance (VS Pop™) by CR Srikanth at number 89, marked New. Songwriter CR Srikanth, source VS Pop Records LLP, peak 89, streak 1, release date 2 December 2025, first entry date 1 January 2026.",
+    "caption": "Spotify Charts, Local Pulse, San José, Costa Rica, week of 1 January 2026."
+   }
   },
   {
    "chart": "College radio chart (unweighted; publisher to be confirmed)",
@@ -497,5 +509,49 @@
    "url": "/innovations/cutti-wave/",
    "cta": "Details"
   }
- ]
+ ],
+ "highlights": {
+  "year": "2026",
+  "groups": [
+   {
+    "title": "Music",
+    "items": [
+     {
+      "html": "Spotify Local Pulse, San José, Costa Rica: “Lets Dance (VS Pop™)” charted at #89, week of 1 January 2026.",
+      "url": "/recognition/radio-charts/#san-jose"
+     },
+     {
+      "html": "Euro Indie Music Chart: “Lets Dance (VS Pop™)” reached #6, 17 February 2026.",
+      "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/"
+     },
+     {
+      "html": "Guest composer, University of Rhode Island Composers’ Concert, 25 April 2026."
+     },
+     {
+      "html": "New releases: “Another Day” (VS Pop™, 24 September 2026) and “Beneath the Last Autumn Moon” (classical, 4 November 2026).",
+      "url": "/music/"
+     },
+     {
+      "html": "On Spotify: more than 4,000 followers and more than 300,000 total streams (artist-reported from Spotify for Artists, December 2026)."
+     }
+    ]
+   },
+   {
+    "title": "Writing",
+    "items": [
+     {
+      "html": "Pushcart Prize nominee, 2026: “The Attic Record”, nominated by Half and One."
+     },
+     {
+      "html": "Writory International Story Contest, first place: “Souls Festival”, scoring 99.23 out of 100, December 2026.",
+      "url": "https://writoryofficial.com/winning-stories"
+     },
+     {
+      "html": "Published: “Wheat for the Living”, The Hamilton Stone Review, Issue 54 (Spring 2026); “The Attic Record”, Half and One (10 October 2026); “Snakes in the Backyard”, The Thieving Magpie, Issue 36 (21 December 2026).",
+      "url": "/books/#published"
+     }
+    ]
+   }
+  ]
+ }
 }
