@@ -25,7 +25,7 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=8be50c30">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=e44e7001">
 <link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=a77d720f">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
@@ -86,6 +86,11 @@ get_header();
     <p class="lead">A small number of meaningful records, each with a date, context and a link to the original source.</p>
     <div class="btn-row"><a class="btn btn--gold" href="/recognition/radio-charts/">Radio &amp; charts archive</a><a class="btn btn--ghost" href="/recognition/press/">Press &amp; media</a></div>
   </div>
+</section>
+<section class="section " id="highlights" aria-labelledby="highlights-title">
+<div class="wrap">
+<div class="head " data-reveal><p class="kicker">At a glance</p><h2 id="highlights-title">2026 Highlights</h2></div><div class="highlights"><div class="highlights__group" data-reveal><h3>Music</h3><ul><li>Spotify Local Pulse, San José, Costa Rica: “Lets Dance (VS Pop<span class="tm">™</span>)” charted at #89, week of 1 January 2026. <a href="/recognition/radio-charts/#san-jose">More</a></li><li>Euro Indie Music Chart: “Lets Dance (VS Pop<span class="tm">™</span>)” reached #6, 17 February 2026. <a href="https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/" target="_blank" rel="noopener">Source<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>Guest composer, University of Rhode Island Composers’ Concert, 25 April 2026.</li><li>New releases: “Another Day” (VS Pop<span class="tm">™</span>, 24 September 2026) and “Beneath the Last Autumn Moon” (classical, 4 November 2026). <a href="/music/">More</a></li><li>On Spotify: more than 4,400 followers and more than 265,000 plays across the catalogue (public Spotify counts, 26 December 2026).</li></ul></div><div class="highlights__group" data-reveal><h3>Writing</h3><ul><li>Pushcart Prize nominee, 2026: “The Attic Record”, nominated by Half and One.</li><li>Writory International Story Contest, first place: “Souls Festival”, scoring 99.23 out of 100, December 2026. <a href="https://writoryofficial.com/winning-stories" target="_blank" rel="noopener">Source<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>Published: “Wheat for the Living”, The Hamilton Stone Review, Issue 54 (Spring 2026); “The Attic Record”, Half and One (10 October 2026); “Snakes in the Backyard”, The Thieving Magpie, Issue 36 (21 December 2026). <a href="/books/#published">More</a></li></ul></div></div>
+</div>
 </section>
 <section class="section " id="timeline" aria-labelledby="timeline-title">
 <div class="wrap">

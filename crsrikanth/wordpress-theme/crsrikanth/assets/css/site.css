@@ -585,3 +585,23 @@ select.input option { background: var(--night); }
   .news { padding: 12px 14px; }
   .news__list { font-size: 14px; }
 }
+
+/* Recognition: year highlights */
+.highlights { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); margin-top: 34px; }
+@media (min-width: 900px) { .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.highlights__group { padding: 28px 30px; background: var(--slate); border: 1px solid var(--rule); border-radius: var(--radius); }
+.highlights__group h3 { margin: 0 0 14px; font: 500 26px/1.2 var(--serif); }
+.highlights__group ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.highlights__group li { position: relative; padding-left: 20px; font-size: 16px; line-height: 1.55; color: var(--ivory-2); }
+.highlights__group li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 1px; background: var(--gold); }
+.highlights__group li a { color: var(--gold); font-weight: 600; font-size: 14px; white-space: nowrap; }
+
+/* Radio & charts: a single chart record with its screenshot */
+.chart-record { margin-top: 48px; padding-top: 34px; border-top: 1px solid var(--rule); max-width: 760px; scroll-margin-top: 100px; }
+.chart-record h3 { margin: 0; font: 500 28px/1.2 var(--serif); }
+.chart-record p { margin: 12px 0 0; color: var(--ivory-2); }
+.chart-record p a { color: var(--gold); font-weight: 600; }
+.chart-record__shot { margin: 24px 0 0; max-width: 380px; }
+.chart-record__shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule-2); border-radius: var(--radius); }
+.chart-record__shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.chart-record__shot figcaption em { color: var(--muted); }
