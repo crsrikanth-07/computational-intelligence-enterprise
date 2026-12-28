@@ -109,7 +109,7 @@ const footer = `<footer class="site-footer">
         <ul>
           <li><a href="https://open.spotify.com/artist/16N9BJJPufgA3rnpQ06iSa" target="_blank" rel="noopener">Spotify${EXT}</a></li>
           <li><a href="https://music.apple.com/us/artist/cr-srikanth/1763874820" target="_blank" rel="noopener">Apple Music${EXT}</a></li>
-          <li><a href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">IMSLP scores${EXT}</a></li>
+          <li><a href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Score sheets${EXT}</a></li>
           <li><a href="https://www.youtube.com/@CRSrikanthSymphonicResonance" target="_blank" rel="noopener">YouTube${EXT}</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
