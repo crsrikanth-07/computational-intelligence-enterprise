@@ -1,8 +1,8 @@
 {
  "_note": "Music data. Releases, artwork and IMSLP works checked against Apple Music, Spotify, Deezer and IMSLP on 7 Nov 2026. Titles are the published store titles; the (VS Pop™) suffix is shown as the release line.",
- "vspop": "VS Pop™, short for Very Smooth Pop, is the name CR Srikanth gives to his contemporary songs: smooth melodies and pop songwriting, electronic production, cinematic textures and orchestral colour, drawing on classical, Carnatic and Hindustani influences.",
- "classical": "Compositions credited to Ravi Chandra Srikanth Cherukupalli: symphonies such as Pi and Hope, string quartets, nocturnes, sonatas, fugues, études, waltzes and symphonic serenades, catalogued by opus number.",
- "imslpNote": "Free score sheets for 46 works are on IMSLP, the International Music Score Library Project.",
+ "vspop": "VS Pop™, short for Very Smooth Pop, is the name CR Srikanth gives to his contemporary songs: smooth melodies and pop songwriting, electronic production, cinematic textures and orchestral colour, drawing on Western, Carnatic and Hindustani influences.",
+ "classical": "Instrumental and cinematic pieces credited to Ravi Chandra Srikanth Cherukupalli, with free score sheets on IMSLP.",
+ "imslpNote": "Free score sheets are on IMSLP, the International Music Score Library Project.",
  "playlistNote": "The artist reports more than 1,000 playlist placements for the VS Pop™ catalogue across several streaming platforms combined; this is not a Spotify-only figure. Public Spotify snapshot, 7 November 2026: 5,163 monthly listeners.",
  "platforms": [
   {
@@ -257,244 +257,12 @@
    "slug": "fyuzion"
   }
  ],
- "imslp": [
-  {
-   "title": "Abandoned Station, Op.10 No.26",
-   "url": "https://imslp.org/wiki/Abandoned_Station,_Op.10_No.26_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2024"
-  },
-  {
-   "title": "April Flowers, Op.13 No.2",
-   "url": "https://imslp.org/wiki/April_Flowers,_Op.13_No.2_(CR,_Srikanth)",
-   "category": "Fugue · piano · 2023"
-  },
-  {
-   "title": "Aquamorph, Op.13 No.7",
-   "url": "https://imslp.org/wiki/Aquamorph,_Op.13_No.7_(CR,_Srikanth)",
-   "category": "Fugue · piano · 2025"
-  },
-  {
-   "title": "Ars Fugata, Op.13 No.5",
-   "url": "https://imslp.org/wiki/Ars_Fugata,_Op.13_No.5_(CR,_Srikanth)",
-   "category": "Fugue · clarinet, cello, piano · 2024"
-  },
-  {
-   "title": "Bees Orchestra, Op.10 No.4",
-   "url": "https://imslp.org/wiki/Bees_Orchestra,_Op.10_No.4_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2020"
-  },
-  {
-   "title": "BiPolar Melodies, Op.11 No.21",
-   "url": "https://imslp.org/wiki/BiPolar_Melodies,_Op.11_No.21_(CR,_Srikanth)",
-   "category": "Piano · piano · 2024"
-  },
-  {
-   "title": "Cambios sinfónicos in E major, Op.9 No.7",
-   "url": "https://imslp.org/wiki/Cambios_sinf%C3%B3nicos_in_E_major,_Op.9_No.7_(CR,_Srikanth)",
-   "category": "Sonata · orchestra · 2024"
-  },
-  {
-   "title": "Chiaroscuro, Op.13 No.6",
-   "url": "https://imslp.org/wiki/Chiaroscuro,_Op.13_No.6_(CR,_Srikanth)",
-   "category": "Fugue · cello, piano"
-  },
-  {
-   "title": "Cuna de Vientos, Op.16 No.9",
-   "url": "https://imslp.org/wiki/Cuna_de_Vientos,_Op.16_No.9_(CR,_Srikanth)",
-   "category": "Orchestral · jazz orchestra · 2024"
-  },
-  {
-   "title": "Dawn at Midnight",
-   "url": "https://imslp.org/wiki/Dawn_at_Midnight_(CR,_Srikanth)",
-   "category": "Piano · piano · 2025"
-  },
-  {
-   "title": "Desliza, Op.16 No.12",
-   "url": "https://imslp.org/wiki/Desliza,_Op.16_No.12_(CR,_Srikanth)",
-   "category": "Chamber · mixed ensemble · 2025"
-  },
-  {
-   "title": "Elegy's Harmonic Calculus Fugue in C minor, Op.13 No.3",
-   "url": "https://imslp.org/wiki/Elegy's_Harmonic_Calculus_Fugue_in_C_minor,_Op.13_No.3_(CR,_Srikanth)",
-   "category": "Fugue · strings · 2023"
-  },
-  {
-   "title": "Evanesce, Op.11 No.24",
-   "url": "https://imslp.org/wiki/Evanesce,_Op.11_No.24_(CR,_Srikanth)",
-   "category": "Piano · piano · 2025"
-  },
-  {
-   "title": "Fallen Embers, Op.12 No.11",
-   "url": "https://imslp.org/wiki/Fallen_Embers,_Op.12_No.11_(CR,_Srikanth)",
-   "category": "Chamber · violin, piano · 2024"
-  },
-  {
-   "title": "Hope Symphony, Op.2",
-   "url": "https://imslp.org/wiki/Hope_Symphony,_Op.2_(CR,_Srikanth)",
-   "category": "Symphony · orchestra · 2024"
-  },
-  {
-   "title": "I am a failed musician, Op.16 No.11",
-   "url": "https://imslp.org/wiki/I_am_a_failed_musician,_Op.16_No.11_(CR,_Srikanth)",
-   "category": "Chamber · violin"
-  },
-  {
-   "title": "It's Rainy Season Here, Op.7 No.1",
-   "url": "https://imslp.org/wiki/It's_Rainy_Season_Here,_Op.7_No.1_(CR,_Srikanth)",
-   "category": "Chamber · piano, violin, viola, cello, double bass · 2020"
-  },
-  {
-   "title": "Kon-Fugue-Se, Op.13 No.1",
-   "url": "https://imslp.org/wiki/Kon-Fugue-Se,_Op.13_No.1_(CR,_Srikanth)",
-   "category": "Fugue · 2 violins, viola, cello · 2022"
-  },
-  {
-   "title": "May be Sonata, Op.9 No.4",
-   "url": "https://imslp.org/wiki/May_be_Sonata,_Op.9_No.4_(CR,_Srikanth)",
-   "category": "Sonata · viola, piano · 2021"
-  },
-  {
-   "title": "Moonlit Melodies, Op.15 No.4",
-   "url": "https://imslp.org/wiki/Moonlit_Melodies,_Op.15_No.4_(CR,_Srikanth)",
-   "category": "Piano · piano"
-  },
-  {
-   "title": "Most Beautiful, Op.6 No.8",
-   "url": "https://imslp.org/wiki/Most_Beautiful,_Op.6_No.8_(CR,_Srikanth)",
-   "category": "Piano · piano"
-  },
-  {
-   "title": "Mr Silent Storm, Op.10 No.1",
-   "url": "https://imslp.org/wiki/Mr_Silent_Storm,_Op.10_No.1_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2020"
-  },
-  {
-   "title": "Nepi Tanc, Op.6 No.1",
-   "url": "https://imslp.org/wiki/Nepi_Tanc,_Op.6_No.1_(CR,_Srikanth)",
-   "category": "Chamber · 2 violins, viola, cello · 2020"
-  },
-  {
-   "title": "Nocturne, Op.8 No.2",
-   "url": "https://imslp.org/wiki/Nocturne,_Op.8_No.2_(CR,_Srikanth)",
-   "category": "Chamber · violin, piano · 2022"
-  },
-  {
-   "title": "Of Shadows Gathering Where Hope Once Kneeled, Op.11 No.26",
-   "url": "https://imslp.org/wiki/Of_Shadows_Gathering_Where_Hope_Once_Kneeled,_Op.11_No.26_(CR,_Srikanth)",
-   "category": "Piano · piano · 2025"
-  },
-  {
-   "title": "Orchestral Suite",
-   "url": "https://imslp.org/wiki/Orchestral_Suite_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2022"
-  },
-  {
-   "title": "Pi Symphony, Op.1",
-   "url": "https://imslp.org/wiki/Pi_Symphony,_Op.1_(CR,_Srikanth)",
-   "category": "Symphony · strings · 2020"
-  },
-  {
-   "title": "Quartz, Op.7 No.4",
-   "url": "https://imslp.org/wiki/Quartz,_Op.7_No.4_(CR,_Srikanth)",
-   "category": "String quartet · 2 violins, viola, cello · 2025"
-  },
-  {
-   "title": "Rondo di Poesia, Op.20 No.1",
-   "url": "https://imslp.org/wiki/Rondo_di_Poesia,_Op.20_No.1_(CR,_Srikanth)",
-   "category": "Chamber · piccolo, fiddle, guitar, piano, 2 violins, viola, cello · 2024"
-  },
-  {
-   "title": "Rose Garden, Op.6 No.5",
-   "url": "https://imslp.org/wiki/Rose_Garden,_Op.6_No.5_(CR,_Srikanth)",
-   "category": "Piano · piano · 2022"
-  },
-  {
-   "title": "Serein Waltz, Op.6 No.12",
-   "url": "https://imslp.org/wiki/Serein_Waltz,_Op.6_No.12_(CR,_Srikanth)",
-   "category": "Chamber · flute, harp, lush pad, celesta · 2025"
-  },
-  {
-   "title": "Spectral Reverie Fugue, Op.13 No.4",
-   "url": "https://imslp.org/wiki/Spectral_Reverie_Fugue,_Op.13_No.4_(CR,_Srikanth)",
-   "category": "Fugue · piano · 2024"
-  },
-  {
-   "title": "Spring Whispers in E-flat minor, Op.10 No.5",
-   "url": "https://imslp.org/wiki/Spring_Whispers_in_E-flat_minor,_Op.10_No.5_(CR,_Srikanth)",
-   "category": "Chamber · piccolo · 2024"
-  },
-  {
-   "title": "Spyro, Op.11 No.14",
-   "url": "https://imslp.org/wiki/Spyro,_Op.11_No.14_(CR,_Srikanth)",
-   "category": "Piano · piano · 2020"
-  },
-  {
-   "title": "String Quartet in C minor 'Rally', Op.7 No.3",
-   "url": "https://imslp.org/wiki/String_Quartet_in_C_minor_'Rally',_Op.7_No.3_(CR,_Srikanth)",
-   "category": "String quartet · 2 violins, viola, cello · 2023"
-  },
-  {
-   "title": "String Quartet in D minor 'Shattered', Op.10 No.16",
-   "url": "https://imslp.org/wiki/String_Quartet_in_D_minor_'Shattered',_Op.10_No.16_(CR,_Srikanth)",
-   "category": "String quartet · 2 violins, viola, cello · 2020"
-  },
-  {
-   "title": "String Quartet in E major 'Twila', Op.7 No.2",
-   "url": "https://imslp.org/wiki/String_Quartet_in_E_major_'Twila',_Op.7_No.2_(CR,_Srikanth)",
-   "category": "String quartet · 2 violins, viola, cello · 2020"
-  },
-  {
-   "title": "SykLon, Op.10 No.39",
-   "url": "https://imslp.org/wiki/SykLon,_Op.10_No.39_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2025"
-  },
-  {
-   "title": "Symphony No.3, Op.3",
-   "url": "https://imslp.org/wiki/Symphony_No.3,_Op.3_(CR,_Srikanth)",
-   "category": "Symphony · orchestra · 2025"
-  },
-  {
-   "title": "The Other Half of Silence, Op.15 No.1",
-   "url": "https://imslp.org/wiki/The_Other_Half_of_Silence,_Op.15_No.1_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2024"
-  },
-  {
-   "title": "Therym, Op.10 No.38",
-   "url": "https://imslp.org/wiki/Therym,_Op.10_No.38_(CR,_Srikanth)",
-   "category": "Orchestral · orchestra · 2025"
-  },
-  {
-   "title": "Tulips, Tulips and so on, Op.6 No.6",
-   "url": "https://imslp.org/wiki/Tulips,_Tulips_and_so_on,_Op.6_No.6_(CR,_Srikanth)",
-   "category": "Piano · piano · 2021"
-  },
-  {
-   "title": "V-Variations, Op.11 No.16",
-   "url": "https://imslp.org/wiki/V-Variations,_Op.11_No.16_(CR,_Srikanth)",
-   "category": "Piano · piano · 2021"
-  },
-  {
-   "title": "Violin Sonata No.4 in E minor 'May Be', Op.9 No.4",
-   "url": "https://imslp.org/wiki/Violin_Sonata_No.4_in_E_minor_'May_Be',_Op.9_No.4_(CR,_Srikanth)",
-   "category": "Sonata · violin, piano"
-  },
-  {
-   "title": "Waning Shadow, Op.12 No.1",
-   "url": "https://imslp.org/wiki/Waning_Shadow,_Op.12_No.1_(CR,_Srikanth)",
-   "category": "Piano · piano · 2024"
-  },
-  {
-   "title": "Whirlwind Sonata, Op.9 No.8",
-   "url": "https://imslp.org/wiki/Whirlwind_Sonata,_Op.9_No.8_(CR,_Srikanth)",
-   "category": "Sonata · piano"
-  }
- ],
  "latest": [
   {
-   "label": "Latest classical release",
+   "label": "Latest release",
    "title": "Beneath the Last Autumn Moon",
    "credit": "Ravi Chandra Srikanth Cherukupalli",
-   "meta": "Classical single · 4 November 2026",
+   "meta": "Single · 4 November 2026",
    "art": "beneath-the-last-autumn-moon.jpg",
    "embed": "track/4r30HrrU0EiHIILTZXrQFo",
    "links": [
@@ -554,7 +322,7 @@
    "title": "Beneath the Last Autumn Moon",
    "storeTitle": "Beneath the Last Autumn Moon",
    "kind": "classical",
-   "type": "Classical single",
+   "type": "Single",
    "year": "2026",
    "art": "beneath-the-last-autumn-moon.jpg",
    "links": [
@@ -570,17 +338,17 @@
    "slug": "beneath-the-last-autumn-moon",
    "date": "2026-11-04",
    "about": [
-    "A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude.",
+    "A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude.",
     "It moves between intimate piano moments and sweeping strings, while the duduk brings an ancient, human voice to the piece: the feeling of standing beneath a cold October sky as the last leaves of autumn disappear into the night."
    ],
    "facts": {
-    "Style": "Neo-classical · Cinematic · Dark ambient",
+    "Style": "Cinematic · Dark ambient",
     "Key": "D minor",
     "Instruments": "Piano, Armenian duduk, strings, warm pads",
     "Mood": "Melancholic, reflective, autumnal"
    },
    "credit": "Ravi Chandra Srikanth Cherukupalli",
-   "lead": "A slow, dark neo-classical piece in D minor for piano, Armenian duduk, cinematic strings and warm ambient pads."
+   "lead": "A slow, dark piece in D minor for piano, Armenian duduk, cinematic strings and warm ambient pads."
   }
  ]
 }

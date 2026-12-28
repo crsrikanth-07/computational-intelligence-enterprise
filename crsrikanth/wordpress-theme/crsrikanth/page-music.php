@@ -94,10 +94,10 @@ get_header();
 <div class="spotlights"><article class="spotlight" data-reveal>
   <figure class="spotlight__art"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/beneath-the-last-autumn-moon.jpg" alt="Cover artwork for Beneath the Last Autumn Moon" loading="lazy" width="640" height="640"></figure>
   <div class="spotlight__body">
-    <p class="kicker">Latest classical release</p>
+    <p class="kicker">Latest release</p>
     <h3>Beneath the Last Autumn Moon</h3>
     <p class="spotlight__credit">Ravi Chandra Srikanth Cherukupalli</p>
-    <p class="spotlight__meta">Classical single · 4 November 2026</p>
+    <p class="spotlight__meta">Single · 4 November 2026</p>
     <div class="sp-slot"><button class="btn btn--gold" type="button" data-sp="track/4r30HrrU0EiHIILTZXrQFo" data-title="Beneath the Last Autumn Moon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Play here</button><span class="small muted">Loads the Spotify player</span></div>
     <div class="links"><a class="chip" href="https://open.spotify.com/track/4r30HrrU0EiHIILTZXrQFo" target="_blank" rel="noopener">Spotify<span class="visually-hidden"> (opens in a new tab)</span></a><a class="chip" href="https://music.apple.com/us/album/beneath-the-last-autumn-moon/6830632761?i=6830632762" target="_blank" rel="noopener">Apple Music<span class="visually-hidden"> (opens in a new tab)</span></a></div>
     <p data-mt="16"><a class="arrow" href="/music/beneath-the-last-autumn-moon/">About this song<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
@@ -202,12 +202,12 @@ get_header();
 </article><article class="video" data-reveal>
   <div class="video__frame">
     <img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/yt/B-0SXiy-z88.jpg" alt="" loading="lazy" width="480" height="360">
-    <button class="video__play" type="button" data-yt="B-0SXiy-z88" data-title="Abandoned Station, Op. 10 No. 26" aria-label="Play Abandoned Station, Op. 10 No. 26 (loads YouTube)"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg></span></button>
+    <button class="video__play" type="button" data-yt="B-0SXiy-z88" data-title="Abandoned Station" aria-label="Play Abandoned Station (loads YouTube)"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg></span></button>
   </div>
-  <h3>Abandoned Station, Op. 10 No. 26</h3>
+  <h3>Abandoned Station</h3>
   <p>Video on YouTube</p>
 </article></div>
-<p data-mt="40"><strong>Score sheets.</strong> Free score sheets for 46 works are on IMSLP, the International Music Score Library Project. <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+<p data-mt="40"><strong>Score sheets.</strong> Free score sheets are on IMSLP, the International Music Score Library Project. <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </div>
 </section>
 

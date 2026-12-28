@@ -6,13 +6,13 @@
 $GLOBALS['crs_page_head'] = function () { ?>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beneath the Last Autumn Moon | Neo-classical single by CR Srikanth</title>
-<meta name="description" content="A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic… Listen on Spotify and Apple Music.">
+<title>Beneath the Last Autumn Moon | Instrumental single by CR Srikanth</title>
+<meta name="description" content="A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm… Listen on Spotify and Apple Music.">
 <link rel="canonical" href="<?php echo esc_url( home_url( '/music/beneath-the-last-autumn-moon/' ) ); ?>">
 <meta property="og:type" content="music.song">
 <meta property="og:site_name" content="CR Srikanth">
-<meta property="og:title" content="Beneath the Last Autumn Moon | Neo-classical single by CR Srikanth">
-<meta property="og:description" content="A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic… Listen on Spotify and Apple Music.">
+<meta property="og:title" content="Beneath the Last Autumn Moon | Instrumental single by CR Srikanth">
+<meta property="og:description" content="A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm… Listen on Spotify and Apple Music.">
 <meta property="og:url" content="<?php echo esc_url( home_url( '/music/beneath-the-last-autumn-moon/' ) ); ?>">
 <meta property="og:image" content="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/beneath-the-last-autumn-moon.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,8 +34,8 @@ $GLOBALS['crs_page_head'] = function () { ?>
    "@type": "WebPage",
    "@id": "https://crsrikanth.com/music/beneath-the-last-autumn-moon/#page",
    "url": "https://crsrikanth.com/music/beneath-the-last-autumn-moon/",
-   "name": "Beneath the Last Autumn Moon | Neo-classical single by CR Srikanth",
-   "description": "A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic… Listen on Spotify and Apple Music.",
+   "name": "Beneath the Last Autumn Moon | Instrumental single by CR Srikanth",
+   "description": "A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm… Listen on Spotify and Apple Music.",
    "inLanguage": "en",
    "about": {
     "@id": "https://crsrikanth.com/#person"
@@ -76,8 +76,8 @@ $GLOBALS['crs_page_head'] = function () { ?>
     "@id": "https://crsrikanth.com/#person"
    },
    "datePublished": "2026-11-04",
-   "genre": "Neoclassical",
-   "description": "A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude. It moves between intimate piano moments and sweeping strings, while the duduk brings an ancient, human voice to the piece: the feeling of standing beneath a cold October sky as the last leaves of autumn disappear into the night.",
+   "genre": "Instrumental",
+   "description": "A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude. It moves between intimate piano moments and sweeping strings, while the duduk brings an ancient, human voice to the piece: the feeling of standing beneath a cold October sky as the last leaves of autumn disappear into the night.",
    "image": "<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/beneath-the-last-autumn-moon.jpg",
    "sameAs": [
     "https://open.spotify.com/track/4r30HrrU0EiHIILTZXrQFo",
@@ -119,9 +119,9 @@ get_header();
   <canvas data-lines="music" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="crumbs"><a href="/music/">Music</a><span aria-hidden="true">/</span></p>
-    <p class="kicker">Neo-classical single</p>
+    <p class="kicker">Instrumental single</p>
     <h1>Beneath the Last Autumn Moon</h1>
-    <p class="lead">A slow, dark neo-classical piece in D minor for piano, Armenian duduk, cinematic strings and warm ambient pads.</p>
+    <p class="lead">A slow, dark piece in D minor for piano, Armenian duduk, cinematic strings and warm ambient pads.</p>
     <div class="btn-row"><a class="btn btn--gold" href="https://open.spotify.com/track/4r30HrrU0EiHIILTZXrQFo" target="_blank" rel="noopener">Listen on Spotify<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn btn--ghost" href="#listen">Play here</a></div>
   </div>
 </section>
@@ -131,10 +131,10 @@ get_header();
 <h2 class="visually-hidden" id="listen-title">Listen to Beneath the Last Autumn Moon</h2><article class="spotlight" data-reveal>
   <figure class="spotlight__art"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/beneath-the-last-autumn-moon.jpg" alt="Cover artwork for Beneath the Last Autumn Moon" loading="lazy" width="640" height="640"></figure>
   <div class="spotlight__body">
-    <p class="kicker">Neo-classical single</p>
+    <p class="kicker">Instrumental single</p>
     <h3>Beneath the Last Autumn Moon</h3>
     <p class="spotlight__credit">Ravi Chandra Srikanth Cherukupalli</p>
-    <p class="spotlight__meta">Classical single · 4 November 2026</p>
+    <p class="spotlight__meta">Single · 4 November 2026</p>
     <div class="sp-slot"><button class="btn btn--gold" type="button" data-sp="track/4r30HrrU0EiHIILTZXrQFo" data-title="Beneath the Last Autumn Moon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Play here</button><span class="small muted">Loads the Spotify player</span></div>
     <div class="links"><a class="chip" href="https://open.spotify.com/track/4r30HrrU0EiHIILTZXrQFo" target="_blank" rel="noopener">Spotify<span class="visually-hidden"> (opens in a new tab)</span></a><a class="chip" href="https://music.apple.com/us/album/beneath-the-last-autumn-moon/6830632761?i=6830632762" target="_blank" rel="noopener">Apple Music<span class="visually-hidden"> (opens in a new tab)</span></a></div>
 
@@ -145,8 +145,8 @@ get_header();
 
 <section class="section section--slate" id="about" aria-labelledby="about-title">
 <div class="wrap">
-<div class="grid grid--2"><div data-reveal><p class="kicker">About the song</p><h2 id="about-title" data-mt="18">Beneath the Last Autumn Moon</h2></div><div class="prose" data-reveal><p>A slow, dark and emotional neo-classical, cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude.</p><p>It moves between intimate piano moments and sweeping strings, while the duduk brings an ancient, human voice to the piece: the feeling of standing beneath a cold October sky as the last leaves of autumn disappear into the night.</p>
-<dl class="book-detail__facts song-facts"><dt>Style</dt><dd>Neo-classical · Cinematic · Dark ambient</dd><dt>Key</dt><dd>D minor</dd><dt>Instruments</dt><dd>Piano, Armenian duduk, strings, warm pads</dd><dt>Mood</dt><dd>Melancholic, reflective, autumnal</dd></dl></div></div>
+<div class="grid grid--2"><div data-reveal><p class="kicker">About the song</p><h2 id="about-title" data-mt="18">Beneath the Last Autumn Moon</h2></div><div class="prose" data-reveal><p>A slow, dark and emotional cinematic ballad in D minor, blending Armenian duduk, piano, cinematic strings and warm ambient pads into an atmospheric journey through memory, time, autumn and solitude.</p><p>It moves between intimate piano moments and sweeping strings, while the duduk brings an ancient, human voice to the piece: the feeling of standing beneath a cold October sky as the last leaves of autumn disappear into the night.</p>
+<dl class="book-detail__facts song-facts"><dt>Style</dt><dd>Cinematic · Dark ambient</dd><dt>Key</dt><dd>D minor</dd><dt>Instruments</dt><dd>Piano, Armenian duduk, strings, warm pads</dd><dt>Mood</dt><dd>Melancholic, reflective, autumnal</dd></dl></div></div>
 </div>
 </section>
 

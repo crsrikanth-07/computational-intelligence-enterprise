@@ -110,10 +110,10 @@
   {
    "date": "Since 2020",
    "type": "Published scores",
-   "title": "46 Works on IMSLP",
-   "text": "Symphonies, string quartets, fugues, sonatas, piano, chamber and orchestral works, published with free scores on the International Music Score Library Project.",
+   "title": "Free Score Sheets on IMSLP",
+   "text": "Score sheets published free on the International Music Score Library Project.",
    "url": "https://imslp.org/wiki/Category:CR,_Srikanth",
-   "cta": "Open the catalogue"
+   "cta": "Open IMSLP"
   }
  ],
  "charts": [
@@ -146,7 +146,7 @@
   },
   {
    "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Abandoned Station, Op. 10 No. 26",
+   "track": "Abandoned Station",
    "position": "#7",
    "date": "13 Apr 2026",
    "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-april-2026",
@@ -155,7 +155,7 @@
   },
   {
    "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Abandoned Station, Op. 10 No. 26",
+   "track": "Abandoned Station",
    "position": "#4",
    "date": "27 Jan 2025",
    "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-27th-january-2025",
@@ -456,7 +456,7 @@
  ],
  "bio": [
   "CR Srikanth, also known as Ravi Chandra Srikanth Cherukupalli, is a composer, recording artist, writer of literary fiction and builder of tools for musical creation. He works across all four, and treats them as one practice: different ways for the same imagination to take form.",
-  "As a composer he works between traditions. His musical foundation is in Western classical music as well as Carnatic and Hindustani music, and the influence of all three runs through a catalogue he numbers by opus: symphonies such as Pi and Hope, string quartets, nocturnes, sonatas, fugues, études, waltzes and a long series of symphonic serenades. Selected scores are published for free on IMSLP, the International Music Score Library Project, and in spring 2026 his piano works were performed at the University of Rhode Island Composers’ Concert, where he was the guest composer. He completed Berklee Online’s Music Composition for Film and TV 2 and is a registered ASCAP composer and publisher.",
+  "As a composer he works between traditions. His musical foundation is in Western, Carnatic and Hindustani music, and all three run through his writing. Selected score sheets are free on IMSLP, the International Music Score Library Project, and in spring 2026 his piano works were performed at the University of Rhode Island Composers’ Concert, where he was the guest composer. He completed Berklee Online’s Music Composition for Film and TV 2 and is a registered ASCAP composer and publisher.",
   "As a recording artist he created VS Pop™, short for Very Smooth Pop: songs that join pop songwriting and electronic production to cinematic textures and orchestral colour. VS Pop™ releases are distributed worldwide, have been played on college, community and FM radio in several countries, and have appeared on independent charts.",
   "As an author he writes literary fiction about memory, family, identity, moral choice and the passage of time. He has published short stories in The Hamilton Stone Review, Half and One and The Thieving Magpie. His story “The Attic Record” was nominated for the 2026 Pushcart Prize, and his story “Souls Festival” took first place in the Writory International Story Contest. His books, published in 2026, include the collection Tales from Bellavere and Lindenfeld, the novella The Debt of the Fifth Month, and the novels August 18th, GOTTESGABE, Kamil &amp; Hassan Drama Company and The House on the Hill Above the River. Several of them share towns and families, so they can be read as one connected world.",
   "As an innovator he builds the tools he wants as a composer. A software architect by profession, he has spent years on algorithmic composition, counterpoint and raga engines, and now on CuTTI: CuTTI Studio, an assistant arranger that turns a brief or a score into a ready-to-work session in the DAW, CuTTI Score, which turns printed music into editable, playable scores, and CuTTI Wave, a wavetable synth. All three are in private beta, and all rest on one principle: the composer stays in charge."
@@ -528,7 +528,7 @@
       "html": "Guest composer, University of Rhode Island Composers’ Concert, 25 April 2026."
      },
      {
-      "html": "New releases: “Another Day” (VS Pop™, 24 September 2026) and “Beneath the Last Autumn Moon” (classical, 4 November 2026).",
+      "html": "New releases: “Another Day” (VS Pop™, 24 September 2026) and “Beneath the Last Autumn Moon” (instrumental, 4 November 2026).",
       "url": "/music/"
      },
      {

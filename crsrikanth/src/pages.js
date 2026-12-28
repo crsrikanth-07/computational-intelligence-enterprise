@@ -3,7 +3,7 @@ const fs = require('fs'), path = require('path');
 const L = require('./lib.js'), ART = require('./art.js');
 const { concert, spotlight, playlist, esc, tm, page, arrow, chip, kicker, phero, release, video, book, bookCover, milestone, verify, EXT } = L;
 const C = n => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content', n + '.json'), 'utf8'));
-const lit = C('literature'), music = C('music'), rec = C('recognition'), cat = C('catalogue'), vids = C('videos'), inn = C('innovations');
+const lit = C('literature'), music = C('music'), rec = C('recognition'), vids = C('videos'), inn = C('innovations');
 
 const section = (cls, id, inner, label) => `<section class="section ${cls}"${id ? ` id="${id}"` : ''}${label ? ` aria-labelledby="${label}"` : ''}>\n<div class="wrap">\n${inner}\n</div>\n</section>`;
 const head = (k, h, id, lead = '', cls = '') => cls.includes('split')
@@ -13,7 +13,7 @@ const finale = (h, p, btns) => section('finale section--ink', '', `<div data-rev
 const featuredBooks = lit.books.filter(b => !b.earlier);
 
 // ---------------- HOME ----------------
-const home = page({ path: '/', title: 'CR Srikanth | Composer, Author, Innovator', desc: 'The creative world of CR Srikanth: orchestral and classical composition, VS Pop™ recordings, literary fiction, and CuTTI music technology.' }, `
+const home = page({ path: '/', title: 'CR Srikanth | Composer, Author, Innovator', desc: 'The creative world of CR Srikanth: music and VS Pop™ recordings, literary fiction, and CuTTI music technology.' }, `
 <section class="hero" aria-labelledby="hero-title">
   <canvas data-lines="all" aria-hidden="true"></canvas>
   <div class="hero__veil"></div>
@@ -35,14 +35,14 @@ ${section('section--slate', 'intro', `<div class="intro">
   <div data-reveal>${kicker('A world of music, words and ideas')}<p class="statement" data-mt="26">One creative mind. <em>Many forms</em> of expression.</p></div>
   <div class="intro__body" data-reveal>
     <p>CR Srikanth, also known as Ravi Chandra Srikanth Cherukupalli, is a composer, recording artist, fiction writer and creative-technology innovator.</p>
-    <p>His work moves between classical composition and contemporary pop, between literary storytelling and the building of new tools for musical creation. From orchestral scores to published fiction, and from VS Pop™ to the CuTTI tools, it explores the different ways imagination can take form.</p>
+    <p>His work moves between cinematic instrumental music and contemporary pop, between literary storytelling and the building of new tools for musical creation. From songs and score sheets to published fiction, and from VS Pop™ to the CuTTI tools, it explores the different ways imagination can take form.</p>
     <p>${arrow('/about/', 'Read the biography')}</p>
   </div>
 </div>`)}
 
 ${section('', 'worlds', `${head('Three creative worlds', 'Sound. Story. <em>Invention.</em>', 'worlds-title', '', 'head--center')}
 <div class="worlds">
-  <a class="world world--music" href="/music/" data-reveal><div class="world__art">${ART.music}</div><span class="world__label">Music</span><span class="world__title">Sound Without Boundaries</span><span class="world__text">Classical composition, orchestral expression, cinematic music and VS Pop™.</span><span class="arrow">Explore music${L.ARROW}</span></a>
+  <a class="world world--music" href="/music/" data-reveal><div class="world__art">${ART.music}</div><span class="world__label">Music</span><span class="world__title">Sound Without Boundaries</span><span class="world__text">VS Pop™ songs, cinematic instrumentals and free score sheets.</span><span class="arrow">Explore music${L.ARROW}</span></a>
   <a class="world world--words" href="/books/" data-reveal><div class="world__art">${ART.words}</div><span class="world__label">Literature</span><span class="world__title">Stories Beyond the Page</span><span class="world__text">Novels, a story collection and short fiction about memory, identity, family and time.</span><span class="arrow">Explore books &amp; stories${L.ARROW}</span></a>
   <a class="world world--tech" href="/innovations/" data-reveal><div class="world__art">${ART.tech}</div><span class="world__label">Innovation</span><span class="world__title">Technology for Musical Imagination</span><span class="world__text">CuTTI Studio, CuTTI Score and CuTTI Wave: a studio assistant that turns ideas and scores into sessions, a reader that turns printed music into editable scores, and a wavetable synth.</span><span class="arrow">Explore innovations${L.ARROW}</span></a>
 </div>`, 'worlds-title')}
@@ -91,9 +91,8 @@ ${finale('Commission, License or Collaborate.', 'For film, games, concert works,
 `);
 
 const compositions = page({ path: '/music/compositions/', title: 'Score Sheets | CR Srikanth', desc: 'Free score sheets by Ravi Chandra Srikanth Cherukupalli (CR Srikanth) on IMSLP, the International Music Score Library Project.', og: 'og-music.jpg' }, `
-${phero({ kicker: 'Score sheets', title: 'Free on IMSLP.', lead: music.imslpNote, variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a>` })}
-${section('', 'imslp', `<h2 class="visually-hidden" id="imslp-title">Scores</h2>
-<div class="works">${music.imslp.map(w => `<div class="work"><span class="work__title">${esc(w.title)}</span><span class="work__meta">${esc(w.category || '')}</span><span class="work__links">${chip(w.url, 'Score on IMSLP')}</span></div>`).join('')}</div>`, 'imslp-title')}
+${phero({ kicker: 'Score sheets', title: 'Free on IMSLP.', lead: 'Score sheets for performers and students, free to download.', variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a>` })}
+${section('', 'imslp', `<div class="note"><strong>Score sheets.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a></div>`)}
 `);
 
 // ---------------- BOOKS ----------------
@@ -219,10 +218,10 @@ ${section('section--paper', 'books', `${head('Books', 'Buy the <em>Books</em>.',
 <div class="shop-books">${lit.books.map(shopBook).join('')}</div>
 <div class="note note--paper" data-mt="40"><strong>How buying works.</strong> Books and music are sold by the stores linked here, at their own prices and in their own currencies; nothing is sold directly on this site, and no payment details are collected here. Availability differs from country to country.</div>`, 'shop-books-title')}
 
-${section('section--ink', 'music', `${head('Music', 'Listen, Follow, <em>Download</em>.', 'shop-music-title', 'The recordings are on every major streaming service. The classical scores are free.')}
+${section('section--ink', 'music', `${head('Music', 'Listen, Follow, <em>Download</em>.', 'shop-music-title', 'The recordings are on every major streaming service. The score sheets are free.')}
 <div class="btn-row" data-reveal>${music.platforms.map(l => `<a class="btn ${l.label === 'Spotify' ? 'btn--gold' : 'btn--ghost'}" href="${l.url}" target="_blank" rel="noopener">${l.label}${EXT}</a>`).join('')}</div>
 <div class="shop-rels" data-mt="40">${music.latest.map(shopRelease).join('')}${music.releases.filter(r => r.featured && !music.latest.some(l => l.title === r.title)).slice(0, 2).map(shopRelease).join('')}</div>
-<div class="shop-scores" data-mt="40" data-reveal>${kicker('Scores')}<h3 data-mt="12">46 Scores, Free on IMSLP.</h3><p class="lead" data-mt="10">${music.imslpNote}</p><div class="btn-row" data-mt="18"><a class="btn btn--ghost" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Download on IMSLP${EXT}</a><a class="btn btn--ghost" href="/music/compositions/">The works list</a></div></div>`, 'shop-music-title')}
+<div class="shop-scores" data-mt="40" data-reveal>${kicker('Scores')}<h3 data-mt="12">Free Score Sheets on IMSLP.</h3><p class="lead" data-mt="10">${music.imslpNote}</p><div class="btn-row" data-mt="18"><a class="btn btn--ghost" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Download on IMSLP${EXT}</a><a class="btn btn--ghost" href="/music/compositions/">The works list</a></div></div>`, 'shop-music-title')}
 
 ${section('tech', 'cutti', `${head(inn.beta.kicker, inn.beta.title, 'shop-cutti-title', inn.beta.lead)}
 <div class="grid grid--2">
@@ -353,7 +352,7 @@ function songPage(r) {
   const url = `${L.SITE}/music/${r.slug}/`;
   const name = plain(r.title);
   const isPop = r.kind === 'vspop';
-  const kind = isPop ? 'VS Pop™ single' : 'Neo-classical single';
+  const kind = isPop ? 'VS Pop™ single' : 'Instrumental single';
   const title = `${name} | ${kind} by CR Srikanth`.length <= 70 ? `${name} | ${kind} by CR Srikanth` : `${name} | CR Srikanth`;
   const when = r.date ? longDate(r.date) : r.year;
   const platforms = (r.links || []).map(l => l.label).join(', ').replace(/, ([^,]*)$/, ' and $1');
@@ -369,7 +368,7 @@ function songPage(r) {
   const songFactsList = r.facts || { Type: kind, Released: when, 'Store title': plain(r.storeTitle || r.title), 'Listen on': platforms };
   const image = r.art ? `${L.SITE}/assets/art/${r.art}` : '';
   const ld = [
-    { '@type': 'MusicRecording', '@id': url + '#recording', name, url, byArtist: { '@id': L.SITE + '/#person' }, ...(r.date ? { datePublished: r.date } : {}), genre: isPop ? 'Pop' : 'Neoclassical',
+    { '@type': 'MusicRecording', '@id': url + '#recording', name, url, byArtist: { '@id': L.SITE + '/#person' }, ...(r.date ? { datePublished: r.date } : {}), genre: isPop ? 'Pop' : 'Instrumental',
       description: plain(about.join(' ')), ...(image ? { image } : {}), sameAs: (r.links || []).map(l => l.url) },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: L.SITE + '/' },
