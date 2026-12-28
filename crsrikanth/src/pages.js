@@ -47,10 +47,9 @@ ${section('', 'worlds', `${head('Three creative worlds', 'Sound. Story. <em>Inve
   <a class="world world--tech" href="/innovations/" data-reveal><div class="world__art">${ART.tech}</div><span class="world__label">Innovation</span><span class="world__title">Technology for Musical Imagination</span><span class="world__text">CuTTI Studio, CuTTI Score and CuTTI Wave: a studio assistant that turns ideas and scores into sessions, a reader that turns printed music into editable scores, and a wavetable synth.</span><span class="arrow">Explore innovations${L.ARROW}</span></a>
 </div>`, 'worlds-title')}
 
-${section('section--ink', 'listen', `${head('Selected works · Music', 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', 'listen-title', 'Contemporary VS Pop™ recordings and orchestral works, selected from a catalogue of original music.', 'head--split')}
+${section('section--ink', 'listen', `${head('Selected works · Music', 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', 'listen-title', 'VS Pop™ recordings, and the guest-composer concert at the University of Rhode Island.', 'head--split')}
 <div class="spotlights">${music.latest.map(spotlight).join('')}</div>
 <div class="releases" data-mt="60">${music.releases.filter(r => r.featured).slice(0, 4).map(release).join('')}</div>
-<div class="videos" data-mt="60">${vids.filter(v => v.home).map(video).join('')}</div>
 <div data-mt="60">${vids.filter(v => v.kind === 'concert').map(concert).join('')}</div>
 <p data-mt="44">${arrow('/music/', 'All music')}</p>`, 'listen-title')}
 
@@ -69,26 +68,19 @@ ${finale('Music People Can Listen To. Stories People Can Read.', 'Scores to expl
 // ---------------- MUSIC ----------------
 const platforms = music.platforms.map(p => chip(p.url, p.label)).join('');
 const musicPage = page({ path: '/music/', title: 'Music | CR Srikanth: VS Pop™ and Classical Compositions', desc: 'VS Pop™ recordings and classical, orchestral and chamber compositions by CR Srikanth, with streaming links, videos and published scores.', og: 'og-music.jpg' }, `
-${phero({ kicker: 'Music', title: 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', lead: 'Two complementary identities: the contemporary songs of VS Pop™, and a classical catalogue of symphonies, quartets, fugues, piano and chamber works credited to Ravi Chandra Srikanth Cherukupalli.', variant: 'music', buttons: `<a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#classical">Classical works</a>` })}
+${phero({ kicker: 'Music', title: 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', lead: 'The songs of VS Pop™, alongside a smaller body of classical work credited to Ravi Chandra Srikanth Cherukupalli.', variant: 'music', buttons: `<a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#classical">Classical</a>` })}
 
 ${section('section--ink', 'latest', `${head('New releases', 'Just Released.', 'latest-title', 'The newest classical and VS Pop™ recordings. Press play to listen here, or open them on your platform.')}
 <div class="spotlights">${music.latest.map(spotlight).join('')}</div>`, 'latest-title')}
-
-${section('', 'identities', `<div class="duo">
-  <article class="duo__panel duo__panel--pop" data-reveal>${kicker('Contemporary')}<h3 data-mt="18">VS Pop<span class="tm">™</span>: Very Smooth Pop</h3><p>${music.vspop}</p><div class="btn-row"><a class="btn btn--gold" href="#vs-pop">Listen to VS Pop™</a></div></article>
-  <article class="duo__panel duo__panel--classic" data-reveal>${kicker('Classical')}<h3 data-mt="18">Classical and Orchestral</h3><p>${music.classical}</p><div class="btn-row"><a class="btn btn--ghost" href="/music/compositions/">The full catalogue</a></div></article>
-</div>`)}
 
 ${section('section--ink', 'vs-pop', `${head('VS Pop™ releases', 'Pop Songwriting with a <em>Cinematic</em> Heart.', 'vs-title', 'Selected releases with their original artwork. Each links to the official platforms.')}
 <div class="releases">${music.releases.filter(r => r.kind === 'vspop').map(release).join('')}</div>
 <p class="small muted" data-mt="34">Also on: </p><div class="btn-row" data-mt="12">${platforms}</div>`, 'vs-title')}
 
-${section('', 'classical', `${head('Classical &amp; orchestral', 'Symphonies, Quartets, <em>Fugues</em> and Piano Works.', 'cl-title', 'Selected works, with recordings and published scores. Scores are freely available on IMSLP, the International Music Score Library Project.')}
+${section('', 'classical', `${head('Classical', 'Classical Works.', 'cl-title', 'A short selection: the guest-composer concert at the University of Rhode Island, a few recordings, and free scores on IMSLP.')}
 ${vids.filter(v => v.kind === 'concert').map(concert).join('')}
-<div class="releases" data-mt="60">${music.classicalReleases.map(release).join('')}</div>
-<div class="videos" data-mt="60">${vids.filter(v => v.kind === 'classical').map(video).join('')}</div>
-<div class="note" data-mt="50"><strong>Published scores.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open the IMSLP catalogue${EXT}</a></div>
-<p data-mt="34">${arrow('/music/compositions/', 'Browse the full classical catalogue')}</p>`, 'cl-title')}
+<div class="videos" data-mt="60">${vids.filter(v => v.home).map(video).join('')}</div>
+<div class="note" data-mt="50"><strong>Scores.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open the IMSLP catalogue${EXT}</a></div>`, 'cl-title')}
 
 ${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'A Global Digital <em>Music</em> Presence.', 'st-title', 'The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.')}
 <div class="playlists">${music.playlists.map(playlist).join('')}</div>
@@ -98,12 +90,10 @@ ${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'A
 ${finale('Commission, License or Collaborate.', 'For film, games, concert works, sync licensing and recordings.', `<a class="btn btn--gold" href="/contact/?topic=music">Music enquiries</a>`)}
 `);
 
-const compositions = page({ path: '/music/compositions/', title: 'Classical Compositions | CR Srikanth', desc: 'The classical catalogue of CR Srikanth (Ravi Chandra Srikanth Cherukupalli): symphonies, waltzes, string quartets, nocturnes, sonatas, serenades, études, fugues and more, with IMSLP scores.', og: 'og-music.jpg' }, `
-${phero({ kicker: 'Classical catalogue', title: 'Works by Opus.', lead: 'The composer’s own catalogue of classical, orchestral, chamber and piano works, followed by the scores published on IMSLP. The composer reports more than 250 original works in all; this page lists the catalogued opus works.', variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Scores on IMSLP${EXT}</a>` })}
-${section('', 'imslp', `${head('Published scores', 'On IMSLP', 'imslp-title', music.imslpNote)}
+const compositions = page({ path: '/music/compositions/', title: 'Classical Scores on IMSLP | CR Srikanth', desc: 'Classical scores by Ravi Chandra Srikanth Cherukupalli (CR Srikanth), free on IMSLP, the International Music Score Library Project.', og: 'og-music.jpg' }, `
+${phero({ kicker: 'Classical', title: 'Scores on IMSLP.', lead: music.imslpNote, variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a>` })}
+${section('', 'imslp', `<h2 class="visually-hidden" id="imslp-title">Scores</h2>
 <div class="works">${music.imslp.map(w => `<div class="work"><span class="work__title">${esc(w.title)}</span><span class="work__meta">${esc(w.category || '')}</span><span class="work__links">${chip(w.url, 'Score on IMSLP')}</span></div>`).join('')}</div>`, 'imslp-title')}
-${section('section--slate', 'catalogue', `${head('Composer’s catalogue', 'The Opus List', 'cat-title', 'As published by the composer. Recordings and scores are linked where they are publicly available.')}
-${cat.groups.map(g => `<div class="opus" data-reveal><h3>${esc(g.group)} <small>${g.works.length} works</small></h3><ol>${g.works.map(w => `<li><span>${esc(w.title)}</span><span>${esc(w.opus)}</span></li>`).join('')}</ol></div>`).join('')}`, 'cat-title')}
 `);
 
 // ---------------- BOOKS ----------------
