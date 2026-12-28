@@ -213,7 +213,7 @@ get_header();
 
 <section class="section section--slate" id="streaming" aria-labelledby="st-title">
 <div class="wrap">
-<div class="head " data-reveal><p class="kicker">Streaming &amp; playlists</p><h2 id="st-title">A Global Digital <em>Music</em> Presence.</h2><p class="lead">The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.</p></div>
+<div class="head " data-reveal><p class="kicker">Streaming &amp; playlists</p><h2 id="st-title">Where to <em>Listen</em>.</h2><p class="lead">The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.</p></div>
 <div class="playlists"><article class="playlist" data-reveal>
   <figure><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/playlist-light-dance.jpg" alt="Playlist cover for VS Pop Records: Light Dance for Everyday Life" loading="lazy" width="300" height="300"></figure>
   <div><h3>VS Pop Records: Light Dance for Everyday Life</h3><p>A Spotify playlist of light, danceable VS Pop™ songs.</p>

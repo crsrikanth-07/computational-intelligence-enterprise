@@ -21,48 +21,34 @@ const home = page({ path: '/', title: 'CR Srikanth | Composer, Author, Innovator
     <h1 class="hero__name" id="hero-title"><span>CR</span><span class="thin">Srikanth</span></h1>
     <ul class="hero__roles"><li>Composer</li><li>Author</li><li>Innovator</li></ul>
     <p class="hero__line">Where music, stories and technology <em>converge</em>.</p>
-    <p class="hero__sub">A creative world spanning orchestral composition, contemporary sound, literary fiction and intelligent music-making tools.</p>
+    <p class="hero__sub">Songs, stories and tools for musicians.</p>
     <div class="btn-row">
       <a class="btn btn--gold" href="#worlds">Explore the creative world</a>
       <a class="btn btn--ghost" href="/innovations/">Discover the innovations</a>
     </div>
     ${rec.news && rec.news.length ? `<section class="news" aria-label="News"><p class="news__label">News</p><ul class="news__list">${rec.news.map(n => `<li>${n.text} ${n.url ? `<a href="${n.url}"${/^https?:/.test(n.url) ? ' target="_blank" rel="noopener"' : ''}>${n.cta || 'More'}${/^https?:/.test(n.url) ? EXT : ''}</a>` : ''}</li>`).join('')}</ul></section>` : ''}
   </div>
-  <a class="hero__scroll" href="#intro">Scroll<i></i></a>
+  <a class="hero__scroll" href="#worlds">Scroll<i></i></a>
 </section>
-
-${section('section--slate', 'intro', `<div class="intro">
-  <div data-reveal>${kicker('A world of music, words and ideas')}<p class="statement" data-mt="26">One creative mind. <em>Many forms</em> of expression.</p></div>
-  <div class="intro__body" data-reveal>
-    <p>CR Srikanth, also known as Ravi Chandra Srikanth Cherukupalli, is a composer, recording artist, fiction writer and creative-technology innovator.</p>
-    <p>His work moves between cinematic instrumental music and contemporary pop, between literary storytelling and the building of new tools for musical creation. From songs and score sheets to published fiction, and from VS Pop™ to the CuTTI tools, it explores the different ways imagination can take form.</p>
-    <p>${arrow('/about/', 'Read the biography')}</p>
-  </div>
-</div>`)}
 
 ${section('', 'worlds', `${head('Three creative worlds', 'Sound. Story. <em>Invention.</em>', 'worlds-title', '', 'head--center')}
 <div class="worlds">
-  <a class="world world--music" href="/music/" data-reveal><div class="world__art">${ART.music}</div><span class="world__label">Music</span><span class="world__title">Sound Without Boundaries</span><span class="world__text">VS Pop™ songs, cinematic instrumentals and free score sheets.</span><span class="arrow">Explore music${L.ARROW}</span></a>
-  <a class="world world--words" href="/books/" data-reveal><div class="world__art">${ART.words}</div><span class="world__label">Literature</span><span class="world__title">Stories Beyond the Page</span><span class="world__text">Novels, a story collection and short fiction about memory, identity, family and time.</span><span class="arrow">Explore books &amp; stories${L.ARROW}</span></a>
-  <a class="world world--tech" href="/innovations/" data-reveal><div class="world__art">${ART.tech}</div><span class="world__label">Innovation</span><span class="world__title">Technology for Musical Imagination</span><span class="world__text">CuTTI Studio, CuTTI Score and CuTTI Wave: a studio assistant that turns ideas and scores into sessions, a reader that turns printed music into editable scores, and a wavetable synth.</span><span class="arrow">Explore innovations${L.ARROW}</span></a>
+  <a class="world world--music" href="/music/" data-reveal><div class="world__art">${ART.music}</div><span class="world__label">Music</span><span class="world__title">Songs and Instrumentals</span><span class="world__text">VS Pop™ songs, cinematic instrumentals and free score sheets.</span><span class="arrow">Explore music${L.ARROW}</span></a>
+  <a class="world world--words" href="/books/" data-reveal><div class="world__art">${ART.words}</div><span class="world__label">Literature</span><span class="world__title">Stories and Books</span><span class="world__text">Novels, a story collection and short fiction about memory, identity, family and time.</span><span class="arrow">Explore books &amp; stories${L.ARROW}</span></a>
+  <a class="world world--tech" href="/innovations/" data-reveal><div class="world__art">${ART.tech}</div><span class="world__label">Innovation</span><span class="world__title">Tools for Musicians</span><span class="world__text">CuTTI Studio, CuTTI Score and CuTTI Wave, three tools for composers.</span><span class="arrow">Explore innovations${L.ARROW}</span></a>
 </div>`, 'worlds-title')}
 
-${section('section--ink', 'listen', `${head('Selected works · Music', 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', 'listen-title', 'VS Pop™ recordings, and the guest-composer concert at the University of Rhode Island.', 'head--split')}
+${section('section--ink', 'listen', `${head('Music', 'Latest <em>Music</em>.', 'listen-title', 'New releases, and the guest-composer concert at the University of Rhode Island.', 'head--split')}
 <div class="spotlights">${music.latest.map(spotlight).join('')}</div>
-<div class="releases" data-mt="60">${music.releases.filter(r => r.featured).slice(0, 4).map(release).join('')}</div>
 <div data-mt="60">${vids.filter(v => v.kind === 'concert').map(concert).join('')}</div>
 <p data-mt="44">${arrow('/music/', 'All music')}</p>`, 'listen-title')}
 
-${section('section--paper', 'read', `${head('Selected works · Literature', 'Stories of Memory, Place and the <em>Human Condition</em>.', 'read-title', 'Short fiction published by independent literary magazines, and books from imagined towns, theatres and inherited histories.', 'head--split')}
-<div class="pubs">${lit.publications.map(p => `<article class="pub" data-reveal><p class="pub__outlet">${p.outlet}</p><h3 class="pub__title">${p.title}</h3><p class="pub__meta">${p.issue}</p>${p.honour ? `<p class="pub__honour">${p.honour}</p>` : ''}<p class="pub__text">${p.text}</p><div class="btn-row"><a class="btn btn--ink" href="${p.url}" target="_blank" rel="noopener">Read the story${EXT}</a></div></article>`).join('')}</div>
-<div class="books" data-mt="70">${featuredBooks.slice(0, 3).map(book).join('')}</div>
+${section('section--paper', 'read', `${head('Stories', 'Latest <em>Stories</em>.', 'read-title', 'Short fiction in independent literary magazines.', 'head--split')}
+<div class="pubs">${lit.publications.map(p => `<article class="pub" data-reveal><p class="pub__outlet">${p.outlet}</p><h3 class="pub__title">${p.title}</h3><p class="pub__meta">${p.issue}</p>${p.honour ? `<p class="pub__honour">${p.honour}</p>` : ''}<div class="btn-row"><a class="btn btn--ink" href="${p.url}" target="_blank" rel="noopener">Read the story${EXT}</a></div></article>`).join('')}</div>
 <p data-mt="44">${arrow('/books/', 'All books &amp; stories')}</p>`, 'read-title')}
 
-${section('section--slate', 'milestones', `${head('Selected milestones', 'Achievements You Can <em>Verify</em>.', 'ms-title', 'A few dated records, each with its original source.', 'head--split')}
-<div class="timeline">${rec.milestones.filter(m => m.home).map(milestone).join('')}</div>
-<p>${arrow('/recognition/', 'All recognition')}</p>`, 'ms-title')}
 
-${finale('Music People Can Listen To. Stories People Can Read.', 'Scores to explore, innovations to discover, and a direct line for collaborations, commissions, literary correspondence and media.', `<a class="btn btn--gold" href="/contact/">Get in touch</a><a class="btn btn--ghost" href="/shop/">Visit the shop</a>`)}
+${finale('Get in Touch.', 'For collaborations, commissions, literary correspondence and media.', `<a class="btn btn--gold" href="/contact/">Get in touch</a><a class="btn btn--ghost" href="/shop/">Visit the shop</a>`)}
 `);
 
 // ---------------- MUSIC ----------------
@@ -82,7 +68,7 @@ ${vids.filter(v => v.kind === 'concert').map(concert).join('')}
 <div class="videos" data-mt="60">${vids.filter(v => v.home).map(video).join('')}</div>
 <p data-mt="40"><strong>Score sheets.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a></p>`, 'sc-title')}
 
-${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'A Global Digital <em>Music</em> Presence.', 'st-title', 'The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.')}
+${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'Where to <em>Listen</em>.', 'st-title', 'The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.')}
 <div class="playlists">${music.playlists.map(playlist).join('')}</div>
 <div class="btn-row" data-mt="40">${platforms}</div>
 <p class="small muted" data-mt="28">${music.playlistNote}</p>`, 'st-title')}
