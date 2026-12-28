@@ -89,7 +89,7 @@ const footer = `<footer class="site-footer">
         <h2>Explore</h2>
         <ul>
           <li><a href="/music/">Music</a></li>
-          <li><a href="/music/compositions/">Classical scores</a></li>
+          <li><a href="/music/compositions/">Score sheets</a></li>
           <li><a href="/books/">Books &amp; Stories</a></li>
           <li><a href="/innovations/">Innovations</a></li>
           <li><a href="/shop/">Shop</a></li>

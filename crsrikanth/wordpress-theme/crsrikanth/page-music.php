@@ -6,13 +6,13 @@
 $GLOBALS['crs_page_head'] = function () { ?>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Music | CR Srikanth: VS Pop™ and Classical Compositions</title>
-<meta name="description" content="VS Pop™ recordings and classical, orchestral and chamber compositions by CR Srikanth, with streaming links, videos and published scores.">
+<title>Music | CR Srikanth: VS Pop™, Concert and Score Sheets</title>
+<meta name="description" content="VS Pop™ recordings by CR Srikanth, with streaming links, the URI guest-composer concert, videos and free score sheets on IMSLP.">
 <link rel="canonical" href="<?php echo esc_url( home_url( '/music/' ) ); ?>">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CR Srikanth">
-<meta property="og:title" content="Music | CR Srikanth: VS Pop™ and Classical Compositions">
-<meta property="og:description" content="VS Pop™ recordings and classical, orchestral and chamber compositions by CR Srikanth, with streaming links, videos and published scores.">
+<meta property="og:title" content="Music | CR Srikanth: VS Pop™, Concert and Score Sheets">
+<meta property="og:description" content="VS Pop™ recordings by CR Srikanth, with streaming links, the URI guest-composer concert, videos and free score sheets on IMSLP.">
 <meta property="og:url" content="<?php echo esc_url( home_url( '/music/' ) ); ?>">
 <meta property="og:image" content="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/og-music.jpg">
 <meta property="og:image:width" content="1200">
@@ -36,8 +36,8 @@ $GLOBALS['crs_page_head'] = function () { ?>
    "@type": "WebPage",
    "@id": "https://crsrikanth.com/music/#page",
    "url": "https://crsrikanth.com/music/",
-   "name": "Music | CR Srikanth: VS Pop™ and Classical Compositions",
-   "description": "VS Pop™ recordings and classical, orchestral and chamber compositions by CR Srikanth, with streaming links, videos and published scores.",
+   "name": "Music | CR Srikanth: VS Pop™, Concert and Score Sheets",
+   "description": "VS Pop™ recordings by CR Srikanth, with streaming links, the URI guest-composer concert, videos and free score sheets on IMSLP.",
    "inLanguage": "en",
    "about": {
     "@id": "https://crsrikanth.com/#person"
@@ -83,14 +83,14 @@ get_header();
 
     <p class="kicker">Music</p>
     <h1>A Composer’s Imagination. A <em>Producer’s</em> Sound.</h1>
-    <p class="lead">The songs of VS Pop™, alongside a smaller body of classical work credited to Ravi Chandra Srikanth Cherukupalli.</p>
-    <div class="btn-row"><a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#classical">Classical</a></div>
+    <p class="lead">The songs of VS Pop™, plus a concert, a few videos and free score sheets.</p>
+    <div class="btn-row"><a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#scores">Concert &amp; scores</a></div>
   </div>
 </section>
 
 <section class="section section--ink" id="latest" aria-labelledby="latest-title">
 <div class="wrap">
-<div class="head " data-reveal><p class="kicker">New releases</p><h2 id="latest-title">Just Released.</h2><p class="lead">The newest classical and VS Pop™ recordings. Press play to listen here, or open them on your platform.</p></div>
+<div class="head " data-reveal><p class="kicker">New releases</p><h2 id="latest-title">Just Released.</h2><p class="lead">The newest recordings. Press play to listen here, or open them on your platform.</p></div>
 <div class="spotlights"><article class="spotlight" data-reveal>
   <figure class="spotlight__art"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/art/beneath-the-last-autumn-moon.jpg" alt="Cover artwork for Beneath the Last Autumn Moon" loading="lazy" width="640" height="640"></figure>
   <div class="spotlight__body">
@@ -170,9 +170,9 @@ get_header();
 </div>
 </section>
 
-<section class="section " id="classical" aria-labelledby="cl-title">
+<section class="section " id="scores" aria-labelledby="sc-title">
 <div class="wrap">
-<div class="head " data-reveal><p class="kicker">Classical</p><h2 id="cl-title">Classical Works.</h2><p class="lead">A short selection: the guest-composer concert at the University of Rhode Island, a few recordings, and free scores on IMSLP.</p></div>
+<div class="head " data-reveal><p class="kicker">Concert &amp; scores</p><h2 id="sc-title">Concert, Videos and Score Sheets.</h2></div>
 <article class="concert" data-reveal>
   <div class="video__frame">
     <img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/yt/concert-uri-2026.jpg" alt="" loading="lazy" width="1200" height="630">
@@ -207,7 +207,7 @@ get_header();
   <h3>Abandoned Station, Op. 10 No. 26</h3>
   <p>Video on YouTube</p>
 </article></div>
-<div class="note" data-mt="50"><strong>Scores.</strong> IMSLP, the International Music Score Library Project, publishes 46 of these works with free scores: symphonies, string quartets, fugues, sonatas, piano, chamber and orchestral works. <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open the IMSLP catalogue<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+<p data-mt="40"><strong>Score sheets.</strong> Free score sheets for 46 works are on IMSLP, the International Music Score Library Project. <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </div>
 </section>
 

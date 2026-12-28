@@ -67,20 +67,20 @@ ${finale('Music People Can Listen To. Stories People Can Read.', 'Scores to expl
 
 // ---------------- MUSIC ----------------
 const platforms = music.platforms.map(p => chip(p.url, p.label)).join('');
-const musicPage = page({ path: '/music/', title: 'Music | CR Srikanth: VS Pop™ and Classical Compositions', desc: 'VS Pop™ recordings and classical, orchestral and chamber compositions by CR Srikanth, with streaming links, videos and published scores.', og: 'og-music.jpg' }, `
-${phero({ kicker: 'Music', title: 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', lead: 'The songs of VS Pop™, alongside a smaller body of classical work credited to Ravi Chandra Srikanth Cherukupalli.', variant: 'music', buttons: `<a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#classical">Classical</a>` })}
+const musicPage = page({ path: '/music/', title: 'Music | CR Srikanth: VS Pop™, Concert and Score Sheets', desc: 'VS Pop™ recordings by CR Srikanth, with streaming links, the URI guest-composer concert, videos and free score sheets on IMSLP.', og: 'og-music.jpg' }, `
+${phero({ kicker: 'Music', title: 'A Composer’s Imagination. A <em>Producer’s</em> Sound.', lead: 'The songs of VS Pop™, plus a concert, a few videos and free score sheets.', variant: 'music', buttons: `<a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#scores">Concert &amp; scores</a>` })}
 
-${section('section--ink', 'latest', `${head('New releases', 'Just Released.', 'latest-title', 'The newest classical and VS Pop™ recordings. Press play to listen here, or open them on your platform.')}
+${section('section--ink', 'latest', `${head('New releases', 'Just Released.', 'latest-title', 'The newest recordings. Press play to listen here, or open them on your platform.')}
 <div class="spotlights">${music.latest.map(spotlight).join('')}</div>`, 'latest-title')}
 
 ${section('section--ink', 'vs-pop', `${head('VS Pop™ releases', 'Pop Songwriting with a <em>Cinematic</em> Heart.', 'vs-title', 'Selected releases with their original artwork. Each links to the official platforms.')}
 <div class="releases">${music.releases.filter(r => r.kind === 'vspop').map(release).join('')}</div>
 <p class="small muted" data-mt="34">Also on: </p><div class="btn-row" data-mt="12">${platforms}</div>`, 'vs-title')}
 
-${section('', 'classical', `${head('Classical', 'Classical Works.', 'cl-title', 'A short selection: the guest-composer concert at the University of Rhode Island, a few recordings, and free scores on IMSLP.')}
+${section('', 'scores', `${head('Concert &amp; scores', 'Concert, Videos and Score Sheets.', 'sc-title')}
 ${vids.filter(v => v.kind === 'concert').map(concert).join('')}
 <div class="videos" data-mt="60">${vids.filter(v => v.home).map(video).join('')}</div>
-<div class="note" data-mt="50"><strong>Scores.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open the IMSLP catalogue${EXT}</a></div>`, 'cl-title')}
+<p data-mt="40"><strong>Score sheets.</strong> ${music.imslpNote} <a class="link" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a></p>`, 'sc-title')}
 
 ${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'A Global Digital <em>Music</em> Presence.', 'st-title', 'The catalogue is distributed worldwide. Start with a playlist, or follow the artist on the platform you use.')}
 <div class="playlists">${music.playlists.map(playlist).join('')}</div>
@@ -90,8 +90,8 @@ ${section('section--slate', 'streaming', `${head('Streaming &amp; playlists', 'A
 ${finale('Commission, License or Collaborate.', 'For film, games, concert works, sync licensing and recordings.', `<a class="btn btn--gold" href="/contact/?topic=music">Music enquiries</a>`)}
 `);
 
-const compositions = page({ path: '/music/compositions/', title: 'Classical Scores on IMSLP | CR Srikanth', desc: 'Classical scores by Ravi Chandra Srikanth Cherukupalli (CR Srikanth), free on IMSLP, the International Music Score Library Project.', og: 'og-music.jpg' }, `
-${phero({ kicker: 'Classical', title: 'Scores on IMSLP.', lead: music.imslpNote, variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a>` })}
+const compositions = page({ path: '/music/compositions/', title: 'Score Sheets | CR Srikanth', desc: 'Free score sheets by Ravi Chandra Srikanth Cherukupalli (CR Srikanth) on IMSLP, the International Music Score Library Project.', og: 'og-music.jpg' }, `
+${phero({ kicker: 'Score sheets', title: 'Free on IMSLP.', lead: music.imslpNote, variant: 'music', crumbs: [['/music/', 'Music']], buttons: `<a class="btn btn--gold" href="https://imslp.org/wiki/Category:CR,_Srikanth" target="_blank" rel="noopener">Open IMSLP${EXT}</a>` })}
 ${section('', 'imslp', `<h2 class="visually-hidden" id="imslp-title">Scores</h2>
 <div class="works">${music.imslp.map(w => `<div class="work"><span class="work__title">${esc(w.title)}</span><span class="work__meta">${esc(w.category || '')}</span><span class="work__links">${chip(w.url, 'Score on IMSLP')}</span></div>`).join('')}</div>`, 'imslp-title')}
 `);
