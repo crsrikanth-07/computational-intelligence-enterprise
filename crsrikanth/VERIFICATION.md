@@ -88,4 +88,4 @@ Checked on 7 November 2026 against public sources. **Verified** means the site l
 - Hidden from public display but kept in `content/recognition.json` (`"public": false`): PRYZM #756, Puls FM Borås and Varberg, The Sound Lab, Click Your Radio Hits, MGZC Radio, and the 2,000+ WARM figure. Show them again only with a station log or report.
 - Moon Phase Radio #1 for "Ghosa (The Call)" is now one row covering 13 and 20 January 2025, with both chart links.
 - **To check:** the NACC reports give 19 station adds, but the station table names 18 (8 individually and 10 in the grouped row). Find the missing station in the Planetary Group reports and add it, or correct the figure. Do not invent a station.
-- The Pushcart nomination is still author-reported: no public announcement from Half and One was found on 30 December 2026.
+- The Pushcart nomination is confirmed by Half and One's own newsletter of 15 December 2026 ("We're delighted to announce that we've nominated six pieces… The Attic Record"), held by the author. No public web page lists it yet; add the link if Half and One publishes one.
