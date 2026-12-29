@@ -8,4 +8,4 @@
 
 ## Standard profile bio (from 29 Dec 2026)
 Use this exact one-line bio on every external profile (Spotify, YouTube, iPluggers, MuseScore, Musicaneo, etc.):
-"Composer, writer and creator of VS Pop™. Studied film and TV scoring with Berklee Online. crsrikanth.com"
+"Composer, writer and creator of VS Pop™. Studied film and TV scoring with Berklee Online. https://crsrikanth.com"
