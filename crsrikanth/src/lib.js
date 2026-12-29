@@ -204,7 +204,7 @@ const book = b => `<article class="book" data-reveal>
   </div>
 </article>`;
 
-const milestone = m => `<article class="milestone" data-reveal>
+const milestone = m => `<article class="milestone${m.lead ? ' milestone--lead' : ''}" data-reveal>
   <p class="milestone__date">${m.date}</p>
   <div>
     <span class="milestone__type">${m.type}</span>

@@ -25,7 +25,7 @@ $GLOBALS['crs_page_head'] = function () { ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=a885138f">
+<link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/site.css?v=fb96f5ed">
 <link rel="stylesheet" href="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/css/themes.css?v=024ce7c4">
 <script src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/js/site.js?v=b9ea7f25" defer></script>
 <script type="application/ld+json">
@@ -87,20 +87,46 @@ get_header();
     <div class="btn-row"><a class="btn btn--gold" href="/recognition/radio-charts/">Radio &amp; charts archive</a><a class="btn btn--ghost" href="/recognition/press/">Press &amp; media</a></div>
   </div>
 </section>
-<section class="section " id="highlights" aria-labelledby="highlights-title">
+<section class="section " id="honours" aria-labelledby="honours-title">
 <div class="wrap">
-<div class="head " data-reveal><p class="kicker">At a glance</p><h2 id="highlights-title">2026 Highlights</h2></div><div class="highlights"><div class="highlights__group" data-reveal><h3>Music</h3><ul><li>Spotify Local Pulse, San José, Costa Rica: “Lets Dance (VS Pop<span class="tm">™</span>)” charted at #89, week of 1 January 2026. <a href="/recognition/radio-charts/#san-jose">More</a></li><li>Euro Indie Music Chart: “Lets Dance (VS Pop<span class="tm">™</span>)” reached #6, 17 February 2026. <a href="https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/" target="_blank" rel="noopener">Source<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>Guest composer, University of Rhode Island Composers’ Concert, 25 April 2026.</li><li>New releases: “Another Day” (VS Pop<span class="tm">™</span>, 24 September 2026) and “Beneath the Last Autumn Moon” (instrumental, 4 November 2026). <a href="/music/">More</a></li><li>On Spotify: more than 4,400 followers and more than 265,000 plays across the catalogue (public Spotify counts, 26 December 2026).</li></ul></div><div class="highlights__group" data-reveal><h3>Writing</h3><ul><li>Pushcart Prize nominee, 2026: “The Attic Record”, nominated by Half and One.</li><li>Writory International Story Contest, first place: “Souls Festival”, scoring 99.23 out of 100, December 2026. <a href="https://writoryofficial.com/winning-stories" target="_blank" rel="noopener">Source<span class="visually-hidden"> (opens in a new tab)</span></a></li><li>Published: “Wheat for the Living”, The Hamilton Stone Review, Issue 54 (Spring 2026); “The Attic Record”, Half and One (10 October 2026); “Snakes in the Backyard”, The Thieving Magpie, Issue 36 (21 December 2026). <a href="/books/#published">More</a></li></ul></div></div>
-</div>
-</section>
-<section class="section " id="timeline" aria-labelledby="timeline-title">
-<div class="wrap">
-<h2 class="visually-hidden" id="timeline-title">Timeline</h2><div class="timeline"><article class="milestone" data-reveal>
+<div class="head " data-reveal><p class="kicker">Selected honours</p><h2 id="honours-title">Honours and Milestones.</h2></div><div class="timeline"><article class="milestone milestone--lead" data-reveal>
   <p class="milestone__date">December 2026</p>
   <div>
     <span class="milestone__type">Nomination</span>
-    <h3>Nominated for the Pushcart Prize</h3>
-    <p>“The Attic Record”, first published in Half and One on 10 October 2026, was chosen by the magazine’s editorial and design teams as one of its six nominations for the Pushcart Prize: Best of the Small Presses, the annual anthology of work from small presses, published since 1976.</p>
-    <a class="arrow" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    <h3>Pushcart Prize Nomination</h3>
+    <p>“The Attic Record”, published in Half and One on 10 October 2026, was one of the magazine’s six nominations for the 2026 Pushcart Prize: Best of the Small Presses.</p>
+    <a class="arrow" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read “The Attic Record”<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article><article class="milestone milestone--lead" data-reveal>
+  <p class="milestone__date">25 April 2026</p>
+  <div>
+    <span class="milestone__type">Concert</span>
+    <h3>Guest Composer, University of Rhode Island</h3>
+    <p>Featured guest composer at the Spring 2026 Composers’ Concert of the University of Rhode Island, 8 pm in the URI Fine Arts Center Concert Hall, alongside new works by URI composition students under the guidance of Dr. Eliane Aberdam. Original piano works were performed.</p>
+    <a class="arrow" href="https://www.youtube.com/watch?v=uRePvqj68_I" target="_blank" rel="noopener">Watch the concert (URI Music)<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+  </div>
+</article><article class="milestone" data-reveal>
+  <p class="milestone__date">5 December 2026</p>
+  <div>
+    <span class="milestone__type">Writing contest</span>
+    <h3>First Place, Writory International Story Contest</h3>
+    <p>“Souls Festival” took first place in the September–November 2026 round of Writory’s international story contest. Entries were judged blind, and the round drew writers from 32 countries.</p>
+    <div class="milestone__links"><a class="arrow" href="https://writoryofficial.com/winning-stories" target="_blank" rel="noopener">See the results<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/winning-poem/1134" target="_blank" rel="noopener">Read “Souls Festival”<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/certificate/story-srikanthcr-3092" target="_blank" rel="noopener">Verify the certificate<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+
+  </div>
+</article></div>
+</div>
+</section><section class="section section--slate" id="literary" aria-labelledby="literary-title">
+<div class="wrap">
+<div class="head " data-reveal><p class="kicker">Literary publications</p><h2 id="literary-title">Fiction in Independent Magazines.</h2></div><div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">Spring 2026</p>
+  <div>
+    <span class="milestone__type">Published fiction</span>
+    <h3>“Wheat for the Living” in The Hamilton Stone Review</h3>
+    <p>A short story published in Issue 54 of The Hamilton Stone Review, an independent literary journal.</p>
+    <a class="arrow" href="https://www.hamiltonstone.org/hsr54prose.html#srikanth" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 
   </div>
 </article><article class="milestone" data-reveal>
@@ -112,58 +138,17 @@ get_header();
     <a class="arrow" href="https://thievingmagpie.org/cr-srikanth-fiction/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 
   </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">5 December 2026</p>
+</article></div>
+</div>
+</section><section class="section " id="music" aria-labelledby="music-title">
+<div class="wrap">
+<div class="head " data-reveal><p class="kicker">Music and media</p><h2 id="music-title">Press, Radio and Charts.</h2></div><div class="timeline"><article class="milestone" data-reveal>
+  <p class="milestone__date">May 2025</p>
   <div>
-    <span class="milestone__type">Writing contest</span>
-    <h3>First Place, Writory International Story Contest</h3>
-    <p>“Souls Festival” took first place in the September–November 2026 round, the first round of Writory’s international story contest, scoring 99.23 out of 100. Entries were judged blind against a published rubric, and the round drew writers from 32 countries.</p>
-    <div class="milestone__links"><a class="arrow" href="https://writoryofficial.com/winning-stories" target="_blank" rel="noopener">See the results<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/winning-poem/1134" target="_blank" rel="noopener">Read “Souls Festival”<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://writoryofficial.com/certificate/story-srikanthcr-3092" target="_blank" rel="noopener">Verify the certificate<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
-
-  </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">21 October 2026</p>
-  <div>
-    <span class="milestone__type">Book</span>
-    <h3>Tales from Bellavere and Lindenfeld</h3>
-    <p>The expanded edition of the story collection, in ebook and paperback.</p>
-    <a class="arrow" href="/books/">See the book<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-
-  </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">10 October 2026</p>
-  <div>
-    <span class="milestone__type">Published fiction</span>
-    <h3>“The Attic Record” in Half and One</h3>
-    <p>A short story of memory and music, set in Lindenfeld in 1958, published in the fiction section of the online magazine Half and One on 10 October 2026.</p>
-    <a class="arrow" href="https://halfandone.com/the-attic-record/" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-
-  </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">25 April 2026</p>
-  <div>
-    <span class="milestone__type">Concert</span>
-    <h3>Guest Composer, URI Composers’ Concert</h3>
-    <p>Featured guest composer at the Spring 2026 Composers’ Concert of the University of Rhode Island, 8 pm in the URI Fine Arts Center Concert Hall, alongside new works by URI composition students under the guidance of Dr. Eliane Aberdam. Original piano works were performed.</p>
-    <a class="arrow" href="https://www.youtube.com/watch?v=uRePvqj68_I" target="_blank" rel="noopener">Watch the concert (URI Music)<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-
-  </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">Spring 2026</p>
-  <div>
-    <span class="milestone__type">Published fiction</span>
-    <h3>“Wheat for the Living” in The Hamilton Stone Review</h3>
-    <p>A short story published in Issue 54 of The Hamilton Stone Review, an independent literary journal.</p>
-    <a class="arrow" href="https://www.hamiltonstone.org/hsr54prose.html#srikanth" target="_blank" rel="noopener">Read the story<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-
-  </div>
-</article><article class="milestone" data-reveal>
-  <p class="milestone__date">17 February 2026</p>
-  <div>
-    <span class="milestone__type">Chart</span>
-    <h3>#6, Euro Indie Music Chart</h3>
-    <p>“Lets Dance (VS Pop™)” reached number 6 in week 6 of the weekly Euro Indie Music Chart, published by the European Indie Music Network. Earlier singles reached #6 (“Never Let You Go”, August 2025) and #10 (“Don’t Waste My Time”, December 2025).</p>
-    <a class="arrow" href="https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/" target="_blank" rel="noopener">See the chart<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    <span class="milestone__type">Music journalism</span>
+    <h3>Featured in EARMILK and Notion</h3>
+    <p>Two music publications wrote about the single “Dancing in the Dark”: EARMILK in a feature on 9 May 2025, and Notion in a review on 14 May 2025.</p>
+    <div class="milestone__links"><a class="arrow" href="https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/" target="_blank" rel="noopener">Read EARMILK<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://notion.online/dancing-in-the-dark-vs-pop-by-cr-srikanth/" target="_blank" rel="noopener">Read Notion<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
 
   </div>
 </article><article class="milestone" data-reveal>
@@ -176,24 +161,28 @@ get_header();
 
   </div>
 </article><article class="milestone" data-reveal>
-  <p class="milestone__date">May 2025</p>
+  <p class="milestone__date">2025–2026</p>
   <div>
-    <span class="milestone__type">Music journalism</span>
-    <h3>EARMILK on “Dancing in the Dark”</h3>
-    <p>The music publication EARMILK featured the VS Pop™ single “Dancing in the Dark”.</p>
-    <a class="arrow" href="https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/" target="_blank" rel="noopener">Read the feature<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    <span class="milestone__type">Independent chart</span>
+    <h3>Three Top 10 Entries, Euro Indie Music Chart</h3>
+    <p>On the weekly Euro Indie Music Chart of the European Indie Music Network: “Never Let You Go” at #6 (week 29, August 2025), “Don’t Waste My Time” at #10 (week 51, December 2025) and “Lets Dance” at #6 (week 6, February 2026).</p>
+    <div class="milestone__links"><a class="arrow" href="https://euroindiemusic.info/2025/08/02/euro-indie-music-chart-29-25/" target="_blank" rel="noopener">Week 29<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://euroindiemusic.info/2025/12/29/euro-indie-music-chart-week-51-25/" target="_blank" rel="noopener">Week 51<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="arrow" href="https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/" target="_blank" rel="noopener">Week 6<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
 
   </div>
 </article><article class="milestone" data-reveal>
-  <p class="milestone__date">January 2025</p>
+  <p class="milestone__date">January 2026</p>
   <div>
-    <span class="milestone__type">Chart</span>
-    <h3>#1, Moon Phase Radio Ambient Top 10</h3>
-    <p>“Ghosa (The Call)” topped the weekly Ambient Channel Top 10 of the independent station Moon Phase Radio on 13 and 20 January 2025. The station’s charts are based on listener interactions.</p>
-    <a class="arrow" href="https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-january-2025" target="_blank" rel="noopener">See the chart<span class="visually-hidden"> (opens in a new tab)</span><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    <span class="milestone__type">Streaming city chart</span>
+    <h3>Spotify Local Pulse, San José, Costa Rica</h3>
+    <p>“Lets Dance” entered Spotify’s weekly Local Pulse chart for the city of San José at #89, in the week of 1 January 2026.</p>
+    <a class="arrow" href="/recognition/radio-charts/#san-jose">See the chart record<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 
   </div>
-</article><article class="milestone" data-reveal>
+</article></div>
+</div>
+</section><section class="section section--slate" id="scores" aria-labelledby="scores-title">
+<div class="wrap">
+<div class="head " data-reveal><p class="kicker">Score sheets</p><h2 id="scores-title">Published Scores.</h2></div><div class="timeline"><article class="milestone" data-reveal>
   <p class="milestone__date">Since 2020</p>
   <div>
     <span class="milestone__type">Published scores</span>
@@ -205,7 +194,7 @@ get_header();
 </article></div>
 </div>
 </section>
-<section class="section section--slate" id="archives">
+<section class="section " id="archives">
 <div class="wrap">
 <div class="grid grid--2">
   <a class="card card--link" href="/recognition/radio-charts/" data-reveal><p class="kicker">Archive</p><h3 data-mt="16">Radio &amp; Charts</h3><p>Station records, chart entries and radio-monitoring figures, each with its publisher, scope and date.</p><p data-mt="18"><span class="arrow">Open the archive<svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></p></a>

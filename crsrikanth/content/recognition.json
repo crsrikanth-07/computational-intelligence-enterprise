@@ -1,557 +1,538 @@
 {
- "_note": "Recognition data, checked 7 Nov 2026. verified=true means a public source is linked; false means artist-reported and awaiting a source (see VERIFICATION.md).",
- "milestones": [
-  {
-   "date": "December 2026",
-   "type": "Nomination",
-   "title": "Nominated for the Pushcart Prize",
-   "text": "“The Attic Record”, first published in Half and One on 10 October 2026, was chosen by the magazine’s editorial and design teams as one of its six nominations for the Pushcart Prize: Best of the Small Presses, the annual anthology of work from small presses, published since 1976.",
-   "url": "https://halfandone.com/the-attic-record/",
-   "cta": "Read the story",
-   "home": true
-  },
-  {
-   "date": "21 December 2026",
-   "type": "Published fiction",
-   "title": "“Snakes in the Backyard” in The Thieving Magpie",
-   "text": "A short story published in Issue 36 (Winter 2026/27) of The Thieving Magpie, a digital literary magazine publishing fiction, poetry, essays, art and photography since 2017.",
-   "url": "https://thievingmagpie.org/cr-srikanth-fiction/",
-   "cta": "Read the story"
-  },
-  {
-   "date": "5 December 2026",
-   "type": "Writing contest",
-   "title": "First Place, Writory International Story Contest",
-   "text": "“Souls Festival” took first place in the September–November 2026 round, the first round of Writory’s international story contest, scoring 99.23 out of 100. Entries were judged blind against a published rubric, and the round drew writers from 32 countries.",
-   "url": "https://writoryofficial.com/winning-stories",
-   "cta": "See the results",
-   "links": [
+  "_note": "Recognition data, checked 7 Nov 2026. verified=true means a public source is linked; false means artist-reported and awaiting a source (see VERIFICATION.md).",
+  "milestones": [
     {
-     "url": "https://writoryofficial.com/winning-poem/1134",
-     "label": "Read “Souls Festival”"
+      "group": "honours",
+      "lead": true,
+      "date": "December 2026",
+      "type": "Nomination",
+      "title": "Pushcart Prize Nomination",
+      "text": "“The Attic Record”, published in Half and One on 10 October 2026, was one of the magazine’s six nominations for the 2026 Pushcart Prize: Best of the Small Presses.",
+      "url": "https://halfandone.com/the-attic-record/",
+      "cta": "Read “The Attic Record”"
     },
     {
-     "url": "https://writoryofficial.com/certificate/story-srikanthcr-3092",
-     "label": "Verify the certificate"
+      "group": "honours",
+      "lead": true,
+      "date": "25 April 2026",
+      "type": "Concert",
+      "title": "Guest Composer, University of Rhode Island",
+      "text": "Featured guest composer at the Spring 2026 Composers’ Concert of the University of Rhode Island, 8 pm in the URI Fine Arts Center Concert Hall, alongside new works by URI composition students under the guidance of Dr. Eliane Aberdam. Original piano works were performed.",
+      "url": "https://www.youtube.com/watch?v=uRePvqj68_I",
+      "cta": "Watch the concert (URI Music)"
+    },
+    {
+      "group": "honours",
+      "date": "5 December 2026",
+      "type": "Writing contest",
+      "title": "First Place, Writory International Story Contest",
+      "text": "“Souls Festival” took first place in the September–November 2026 round of Writory’s international story contest. Entries were judged blind, and the round drew writers from 32 countries.",
+      "url": "https://writoryofficial.com/winning-stories",
+      "cta": "See the results",
+      "links": [
+        {
+          "url": "https://writoryofficial.com/winning-poem/1134",
+          "label": "Read “Souls Festival”"
+        },
+        {
+          "url": "https://writoryofficial.com/certificate/story-srikanthcr-3092",
+          "label": "Verify the certificate"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "group": "literary",
+      "date": "Spring 2026",
+      "type": "Published fiction",
+      "title": "“Wheat for the Living” in The Hamilton Stone Review",
+      "text": "A short story published in Issue 54 of The Hamilton Stone Review, an independent literary journal.",
+      "url": "https://www.hamiltonstone.org/hsr54prose.html#srikanth",
+      "cta": "Read the story"
+    },
+    {
+      "group": "literary",
+      "date": "21 December 2026",
+      "type": "Published fiction",
+      "title": "“Snakes in the Backyard” in The Thieving Magpie",
+      "text": "A short story published in Issue 36 (Winter 2026/27) of The Thieving Magpie, a digital literary magazine publishing fiction, poetry, essays, art and photography since 2017.",
+      "url": "https://thievingmagpie.org/cr-srikanth-fiction/",
+      "cta": "Read the story"
+    },
+    {
+      "group": "music",
+      "date": "May 2025",
+      "type": "Music journalism",
+      "title": "Featured in EARMILK and Notion",
+      "text": "Two music publications wrote about the single “Dancing in the Dark”: EARMILK in a feature on 9 May 2025, and Notion in a review on 14 May 2025.",
+      "url": "https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/",
+      "cta": "Read EARMILK",
+      "links": [
+        {
+          "url": "https://notion.online/dancing-in-the-dark-vs-pop-by-cr-srikanth/",
+          "label": "Read Notion"
+        }
+      ]
+    },
+    {
+      "group": "music",
+      "date": "April 2025",
+      "type": "Radio",
+      "title": "FM Airplay in Chicago, and 19 College Radio Adds",
+      "text": "“Dancing in the Dark” was tracked by Mediabase on WCPY-FM Dance Factory, Chicago, with 57 spins between 18 April and 3 May 2025. In the same month the Official Electronic EP was added by 19 NACC-reporting college stations in the United States and Canada, reaching medium rotation at WDWN, WSUW and KXSU.",
+      "url": "/recognition/radio-charts/",
+      "cta": "See the radio archive"
+    },
+    {
+      "group": "music",
+      "date": "2025–2026",
+      "type": "Independent chart",
+      "title": "Three Top 10 Entries, Euro Indie Music Chart",
+      "text": "On the weekly Euro Indie Music Chart of the European Indie Music Network: “Never Let You Go” at #6 (week 29, August 2025), “Don’t Waste My Time” at #10 (week 51, December 2025) and “Lets Dance” at #6 (week 6, February 2026).",
+      "url": "https://euroindiemusic.info/2025/08/02/euro-indie-music-chart-29-25/",
+      "cta": "Week 29",
+      "links": [
+        {
+          "url": "https://euroindiemusic.info/2025/12/29/euro-indie-music-chart-week-51-25/",
+          "label": "Week 51"
+        },
+        {
+          "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/",
+          "label": "Week 6"
+        }
+      ]
+    },
+    {
+      "group": "music",
+      "date": "January 2026",
+      "type": "Streaming city chart",
+      "title": "Spotify Local Pulse, San José, Costa Rica",
+      "text": "“Lets Dance” entered Spotify’s weekly Local Pulse chart for the city of San José at #89, in the week of 1 January 2026.",
+      "url": "/recognition/radio-charts/#san-jose",
+      "cta": "See the chart record"
+    },
+    {
+      "group": "scores",
+      "date": "Since 2020",
+      "type": "Published scores",
+      "title": "Free Score Sheets on IMSLP",
+      "text": "Score sheets published free on the International Music Score Library Project.",
+      "url": "https://imslp.org/wiki/Category:CR,_Srikanth",
+      "cta": "Open IMSLP"
     }
-   ],
-   "verified": true,
-   "home": true
-  },
-  {
-   "date": "21 October 2026",
-   "type": "Book",
-   "title": "Tales from Bellavere and Lindenfeld",
-   "text": "The expanded edition of the story collection, in ebook and paperback.",
-   "url": "/books/",
-   "cta": "See the book"
-  },
-  {
-   "date": "10 October 2026",
-   "type": "Published fiction",
-   "title": "“The Attic Record” in Half and One",
-   "text": "A short story of memory and music, set in Lindenfeld in 1958, published in the fiction section of the online magazine Half and One on 10 October 2026.",
-   "url": "https://halfandone.com/the-attic-record/",
-   "cta": "Read the story",
-   "home": true
-  },
-  {
-   "date": "25 April 2026",
-   "type": "Concert",
-   "title": "Guest Composer, URI Composers’ Concert",
-   "text": "Featured guest composer at the Spring 2026 Composers’ Concert of the University of Rhode Island, 8 pm in the URI Fine Arts Center Concert Hall, alongside new works by URI composition students under the guidance of Dr. Eliane Aberdam. Original piano works were performed.",
-   "home": true,
-   "url": "https://www.youtube.com/watch?v=uRePvqj68_I",
-   "cta": "Watch the concert (URI Music)"
-  },
-  {
-   "date": "Spring 2026",
-   "type": "Published fiction",
-   "title": "“Wheat for the Living” in The Hamilton Stone Review",
-   "text": "A short story published in Issue 54 of The Hamilton Stone Review, an independent literary journal.",
-   "url": "https://www.hamiltonstone.org/hsr54prose.html#srikanth",
-   "cta": "Read the story",
-   "home": true
-  },
-  {
-   "date": "17 February 2026",
-   "type": "Chart",
-   "title": "#6, Euro Indie Music Chart",
-   "text": "“Lets Dance (VS Pop™)” reached number 6 in week 6 of the weekly Euro Indie Music Chart, published by the European Indie Music Network. Earlier singles reached #6 (“Never Let You Go”, August 2025) and #10 (“Don’t Waste My Time”, December 2025).",
-   "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/",
-   "cta": "See the chart",
-   "home": true
-  },
-  {
-   "date": "April 2025",
-   "type": "Radio",
-   "title": "FM Airplay in Chicago, and 19 College Radio Adds",
-   "text": "“Dancing in the Dark” was tracked by Mediabase on WCPY-FM Dance Factory, Chicago, with 57 spins between 18 April and 3 May 2025. In the same month the Official Electronic EP was added by 19 NACC-reporting college stations in the United States and Canada, reaching medium rotation at WDWN, WSUW and KXSU.",
-   "url": "/recognition/radio-charts/",
-   "cta": "See the radio archive",
-   "home": false
-  },
-  {
-   "date": "May 2025",
-   "type": "Music journalism",
-   "title": "EARMILK on “Dancing in the Dark”",
-   "text": "The music publication EARMILK featured the VS Pop™ single “Dancing in the Dark”.",
-   "url": "https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/",
-   "cta": "Read the feature"
-  },
-  {
-   "date": "January 2025",
-   "type": "Chart",
-   "title": "#1, Moon Phase Radio Ambient Top 10",
-   "text": "“Ghosa (The Call)” topped the weekly Ambient Channel Top 10 of the independent station Moon Phase Radio on 13 and 20 January 2025. The station’s charts are based on listener interactions.",
-   "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-january-2025",
-   "cta": "See the chart"
-  },
-  {
-   "date": "Since 2020",
-   "type": "Published scores",
-   "title": "Free Score Sheets on IMSLP",
-   "text": "Score sheets published free on the International Music Score Library Project.",
-   "url": "https://imslp.org/wiki/Category:CR,_Srikanth",
-   "cta": "Open IMSLP"
-  }
- ],
- "charts": [
-  {
-   "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
-   "track": "Lets Dance (VS Pop™)",
-   "position": "#6",
-   "date": "Week 6, published 17 Feb 2026",
-   "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/",
-   "source": "Chart, week 6.26",
-   "verified": true
-  },
-  {
-   "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
-   "track": "Don't Waste My Time (VS Pop™)",
-   "position": "#10",
-   "date": "Week 51, published 29 Dec 2025",
-   "url": "https://euroindiemusic.info/2025/12/29/euro-indie-music-chart-week-51-25/",
-   "source": "Chart, week 51.25",
-   "verified": true
-  },
-  {
-   "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
-   "track": "Never Let You Go (VS Pop™)",
-   "position": "#6",
-   "date": "Week 29, published 2 Aug 2025",
-   "url": "https://euroindiemusic.info/2025/08/02/euro-indie-music-chart-29-25/",
-   "source": "Chart, week 29.25",
-   "verified": true
-  },
-  {
-   "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Abandoned Station",
-   "position": "#7",
-   "date": "13 Apr 2026",
-   "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-april-2026",
-   "source": "Chart, 13 April 2026",
-   "verified": true
-  },
-  {
-   "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Abandoned Station",
-   "position": "#4",
-   "date": "27 Jan 2025",
-   "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-27th-january-2025",
-   "source": "Chart, 27 January 2025",
-   "verified": true
-  },
-  {
-   "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Ghosa (The Call)",
-   "position": "#1",
-   "date": "20 Jan 2025",
-   "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-20th-january-2025",
-   "source": "Chart, 20 January 2025",
-   "verified": true
-  },
-  {
-   "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
-   "track": "Ghosa (The Call)",
-   "position": "#1",
-   "date": "13 Jan 2025",
-   "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-january-2025",
-   "source": "Chart, 13 January 2025",
-   "verified": true
-  },
-  {
-   "chart": "Spotify Charts · Local Pulse, San José, Costa Rica (weekly city chart)",
-   "track": "Lets Dance (VS Pop™)",
-   "position": "#89",
-   "date": "Week of 1 Jan 2026 (new entry)",
-   "url": "https://charts.spotify.com/charts/view/citypulsetrack-sanjose-weekly/2026-01-01",
-   "source": "Spotify Charts (login required)",
-   "verified": true,
-   "record": {
-    "id": "san-jose",
-    "title": "Spotify Local Pulse, San José, Costa Rica: #89",
-    "text": "“Lets Dance (VS Pop™)” entered Spotify’s weekly Local Pulse city chart for San José, Costa Rica, at number 89 in the week of 1 January 2026, as a new entry.",
-    "cta": "View the chart on Spotify (Spotify login required)",
-    "img": "spotify-local-pulse-san-jose-2026-01-01.webp",
-    "w": 760,
-    "h": 1422,
-    "alt": "Spotify Charts on a phone, Costa Rica: Lets Dance (VS Pop™) by CR Srikanth at number 89, marked New. Songwriter CR Srikanth, source VS Pop Records LLP, peak 89, streak 1, release date 2 December 2025, first entry date 1 January 2026.",
-    "caption": "Spotify Charts, Local Pulse, San José, Costa Rica, week of 1 January 2026."
-   }
-  },
-  {
-   "chart": "College radio chart (unweighted; publisher to be confirmed)",
-   "track": "PRYZM",
-   "position": "#756",
-   "date": "25 Jun 2025",
-   "source": "Original chart record to be added",
-   "verified": false
-  }
- ],
- "stations": [
-  {
-   "station": "WCPY-FM, Dance Factory",
-   "country": "United States · Chicago (market #3)",
-   "track": "Dancing in the Dark",
-   "source": "Mediabase Song Analysis Report: 57 spins, 18 April to 3 May 2025, 4 a day in overnight and evening dayparts",
-   "verified": true,
-   "prominent": true,
-   "detail": "Mediabase, 4 May 2025"
-  },
-  {
-   "station": "WDWN",
-   "country": "United States · Auburn, NY (college)",
-   "track": "Official Electronic EP",
-   "source": "Planetary Group NACC report: added 8 April 2025, medium rotation by 30 April",
-   "verified": true,
-   "prominent": true
-  },
-  {
-   "station": "WSUW",
-   "country": "United States · Whitewater, WI (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 8 April 2025, medium rotation by 30 April",
-   "verified": true,
-   "prominent": true
-  },
-  {
-   "station": "KXSU",
-   "country": "United States · Seattle, WA (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 15 April 2025, medium rotation by 30 April",
-   "verified": true,
-   "prominent": true
-  },
-  {
-   "station": "WODU Studios",
-   "country": "United States · Norfolk, VA (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 8 April 2025, light rotation",
-   "verified": true
-  },
-  {
-   "station": "CJLO",
-   "country": "Canada · Montreal (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 8 April 2025",
-   "verified": true
-  },
-  {
-   "station": "WRRC",
-   "country": "United States · Lawrenceville, NJ (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 15 April 2025, light rotation",
-   "verified": true
-  },
-  {
-   "station": "WSPN",
-   "country": "United States · Saratoga Springs, NY (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 21 April 2025, light rotation",
-   "verified": true
-  },
-  {
-   "station": "KWVA",
-   "country": "United States · Eugene, OR (college)",
-   "track": "Official Electronic EP",
-   "source": "NACC report: added 21 April 2025",
-   "verified": true
-  },
-  {
-   "station": "WMUL, WSOE, WWUH, KRUX, CFRU, CHMR, CJUM/UMFM, WIUP, WAHS, M3 Radio",
-   "country": "United States and Canada (college and digital)",
-   "track": "Official Electronic EP",
-   "source": "NACC reports: added between 8 and 22 April 2025",
-   "verified": true
-  },
-  {
-   "station": "Formula Indie (European Indie Music Network)",
-   "country": "Europe",
-   "track": "Dancing in the Dark, Never Let You Go, Don't Waste My Time, Lets Dance and others",
-   "url": "https://euroindiemusic.info/2025/12/22/formula-indie-schedule-from-22nd-28th-to-december/",
-   "source": "Show schedule",
-   "verified": true
-  },
-  {
-   "station": "Celtica Radio",
-   "country": "United Kingdom",
-   "track": "Featured artist (playlist update, May 2026)",
-   "url": "https://celticaradio.com/playlist.html",
-   "source": "Station playlist page",
-   "verified": true
-  },
-  {
-   "station": "Puls FM Borås and Puls FM Varberg",
-   "country": "Sweden",
-   "track": "—",
-   "source": "WARM monitoring (about 200 spins, artist-reported); station log to be added",
-   "verified": false
-  },
-  {
-   "station": "The Sound Lab, Click Your Radio Hits, MGZC Radio",
-   "country": "UK, Canada, USA",
-   "track": "—",
-   "source": "Station logs to be added",
-   "verified": false
-  }
- ],
- "metrics": [
-  {
-   "value": "57",
-   "label": "Mediabase-tracked spins of Dancing in the Dark on WCPY-FM Chicago in 16 days",
-   "source": "Mediabase Song Analysis Report, 18 Apr to 3 May 2025"
-  },
-  {
-   "value": "19",
-   "label": "NACC-reporting college stations that added the Official Electronic EP in April 2025",
-   "source": "Planetary Group NACC reports, 9 to 30 April 2025"
-  },
-  {
-   "value": "3",
-   "label": "college stations in medium rotation by 30 April 2025: WDWN, WSUW, KXSU",
-   "source": "Planetary Group NACC report, 30 April 2025"
-  },
-  {
-   "value": "2,000+",
-   "label": "international radio plays reported by WARM over 12 months, across 40 countries",
-   "source": "Artist-reported · WARM"
-  }
- ],
- "pressGroups": [
-  {
-   "id": "journalism",
-   "kicker": "Music journalism",
-   "title": "Reviews and Features",
-   "items": [
+  ],
+  "charts": [
     {
-     "outlet": "EARMILK",
-     "title": "CR Srikanth lights up the night with “Dancing in the Dark - VS Pop™”",
-     "type": "Feature",
-     "date": "9 May 2025",
-     "url": "https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/"
+      "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
+      "track": "Lets Dance (VS Pop™)",
+      "position": "#6",
+      "date": "Week 6, published 17 Feb 2026",
+      "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/",
+      "source": "Chart, week 6.26",
+      "verified": true
     },
     {
-     "outlet": "Notion",
-     "title": "‘Dancing in the Dark – VS Pop™’ by CR Srikanth",
-     "type": "Review",
-     "date": "14 May 2025",
-     "url": "https://notion.online/dancing-in-the-dark-vs-pop-by-cr-srikanth/"
-    }
-   ]
-  },
-  {
-   "id": "interviews",
-   "kicker": "Interviews &amp; podcasts",
-   "title": "In Conversation",
-   "items": [
-    {
-     "outlet": "European Indie Music Network",
-     "title": "Formula Indie Sessions: Interview with CR Srikanth",
-     "type": "Written interview",
-     "date": "29 May 2026",
-     "url": "https://euroindiemusic.info/2026/05/29/formula-indie-sessions-interview-with-cr-srikanth/"
+      "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
+      "track": "Don't Waste My Time (VS Pop™)",
+      "position": "#10",
+      "date": "Week 51, published 29 Dec 2025",
+      "url": "https://euroindiemusic.info/2025/12/29/euro-indie-music-chart-week-51-25/",
+      "source": "Chart, week 51.25",
+      "verified": true
     },
     {
-     "outlet": "VHC (Vibes, History & Culture)",
-     "title": "C.R. Srikanth",
-     "type": "Podcast · 23 min · a musical journey and the history of Indian music",
-     "date": "9 May 2026",
-     "url": "https://podcasts.apple.com/us/podcast/c-r-srikanth/id1690380829?i=1000766959051",
-     "more": [
-      {
-       "label": "Podbean",
-       "url": "https://kevinwashington142.podbean.com/e/cr-srikanth/"
+      "chart": "European Indie Music Network · Euro Indie Music Chart (weekly, independent)",
+      "track": "Never Let You Go (VS Pop™)",
+      "position": "#6",
+      "date": "Week 29, published 2 Aug 2025",
+      "url": "https://euroindiemusic.info/2025/08/02/euro-indie-music-chart-29-25/",
+      "source": "Chart, week 29.25",
+      "verified": true
+    },
+    {
+      "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
+      "track": "Abandoned Station",
+      "position": "#7",
+      "date": "13 Apr 2026",
+      "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-april-2026",
+      "source": "Chart, 13 April 2026",
+      "verified": true
+    },
+    {
+      "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
+      "track": "Abandoned Station",
+      "position": "#4",
+      "date": "27 Jan 2025",
+      "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-27th-january-2025",
+      "source": "Chart, 27 January 2025",
+      "verified": true
+    },
+    {
+      "chart": "Moon Phase Radio · Ambient Channel Top 10 (weekly, station chart based on listener interactions)",
+      "track": "Ghosa (The Call)",
+      "position": "#1",
+      "date": "13 and 20 Jan 2025 (two consecutive weeks)",
+      "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-20th-january-2025",
+      "source": "Chart, 20 January 2025",
+      "verified": true,
+      "also": {
+        "url": "https://moonphaseradio.com/entries/weekly-music-chart/m-p-r-charts-13th-january-2025",
+        "label": "Week of 13 Jan"
       }
-     ]
     },
     {
-     "outlet": "Phantom Electric Ghost",
-     "title": "Bridging Western & Indian Classical Music: VS Pop™ Orchestral Thinking",
-     "type": "Podcast · 59 min",
-     "date": "8 Mar 2026",
-     "url": "https://podcasts.apple.com/us/podcast/bridging-western-indian-classical-music-w-srikanth/id1378715234?i=1000753927672",
-     "more": [
-      {
-       "label": "Spotify",
-       "url": "https://creators.spotify.com/pod/profile/phantom-electric/episodes/Bridging-Western--Indian-Classical-Music-w-Srikanth-Chary--VS-Pop-Orchestral-Thinking-e3g4fu8"
-      },
-      {
-       "label": "YouTube",
-       "url": "https://www.youtube.com/watch?v=Zg2aS9DRZ_c"
+      "chart": "Spotify Charts · Local Pulse, San José, Costa Rica (weekly city chart)",
+      "track": "Lets Dance (VS Pop™)",
+      "position": "#89",
+      "date": "Week of 1 Jan 2026 (new entry)",
+      "url": "https://charts.spotify.com/charts/view/citypulsetrack-sanjose-weekly/2026-01-01",
+      "source": "Spotify Charts (login required)",
+      "verified": true,
+      "record": {
+        "id": "san-jose",
+        "title": "Spotify Local Pulse, San José, Costa Rica: #89",
+        "text": "“Lets Dance (VS Pop™)” entered Spotify’s weekly Local Pulse city chart for San José, Costa Rica, at number 89 in the week of 1 January 2026, as a new entry.",
+        "cta": "View the chart on Spotify (Spotify login required)",
+        "img": "spotify-local-pulse-san-jose-2026-01-01.webp",
+        "w": 760,
+        "h": 1422,
+        "alt": "Spotify Charts on a phone, Costa Rica: Lets Dance (VS Pop™) by CR Srikanth at number 89, marked New. Songwriter CR Srikanth, source VS Pop Records LLP, peak 89, streak 1, release date 2 December 2025, first entry date 1 January 2026.",
+        "caption": "Spotify Charts, Local Pulse, San José, Costa Rica, week of 1 January 2026."
       }
-     ]
     },
     {
-     "outlet": "EyeOnPop",
-     "title": "Exclusive Interview with CR Srikanth",
-     "type": "Interview",
-     "date": "5 Mar 2026",
-     "url": "https://eyeonpop.com/detail/6124/Exclusive-Interview-with-CR-Srikanth"
-    },
-    {
-     "outlet": "Vigilantes Radio Live!",
-     "title": "The CR Srikanth Interview",
-     "type": "Podcast · 34 min",
-     "date": "20 Feb 2026",
-     "url": "https://podcasts.apple.com/us/podcast/the-cr-srikanth-interview/id1214723015?i=1000751788081",
-     "more": [
-      {
-       "label": "Spotify",
-       "url": "https://open.spotify.com/episode/6Rs91dSbgFGKtT0xi8a371"
-      },
-      {
-       "label": "iHeart",
-       "url": "https://www.iheart.com/podcast/966-vigilantes-radio-live-29999229/episode/the-cr-srikanth-interview-324940381/"
-      },
-      {
-       "label": "Spreaker",
-       "url": "https://www.spreaker.com/episode/the-cr-srikanth-interview--70294655"
-      }
-     ]
+      "chart": "College radio chart (unweighted; publisher to be confirmed)",
+      "track": "PRYZM",
+      "position": "#756",
+      "date": "25 Jun 2025",
+      "source": "Original chart record to be added",
+      "verified": false,
+      "public": false
     }
-   ]
-  },
-  {
-   "id": "literary",
-   "kicker": "Literary publications",
-   "title": "Fiction in Independent Magazines",
-   "items": [
+  ],
+  "stations": [
     {
-     "outlet": "Half and One",
-     "title": "The Attic Record",
-     "type": "Short story",
-     "date": "10 Oct 2026",
-     "url": "https://halfandone.com/the-attic-record/"
+      "station": "WCPY-FM, Dance Factory",
+      "country": "United States · Chicago (market #3)",
+      "track": "Dancing in the Dark",
+      "source": "Mediabase Song Analysis Report: 57 spins, 18 April to 3 May 2025, 4 a day in overnight and evening dayparts",
+      "verified": true,
+      "prominent": true,
+      "detail": "Mediabase, 4 May 2025",
+      "kind": "Commercial FM"
     },
     {
-     "outlet": "The Hamilton Stone Review",
-     "title": "Wheat for the Living",
-     "type": "Short story · Issue 54",
-     "date": "Spring 2026",
-     "url": "https://www.hamiltonstone.org/hsr54prose.html#srikanth"
+      "station": "WDWN",
+      "country": "United States · Auburn, NY (college)",
+      "track": "Official Electronic EP",
+      "source": "Planetary Group NACC report: added 8 April 2025, medium rotation by 30 April",
+      "verified": true,
+      "prominent": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "WSUW",
+      "country": "United States · Whitewater, WI (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 8 April 2025, medium rotation by 30 April",
+      "verified": true,
+      "prominent": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "KXSU",
+      "country": "United States · Seattle, WA (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 15 April 2025, medium rotation by 30 April",
+      "verified": true,
+      "prominent": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "WODU Studios",
+      "country": "United States · Norfolk, VA (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 8 April 2025, light rotation",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "CJLO",
+      "country": "Canada · Montreal (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 8 April 2025",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "WRRC",
+      "country": "United States · Lawrenceville, NJ (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 15 April 2025, light rotation",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "WSPN",
+      "country": "United States · Saratoga Springs, NY (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 21 April 2025, light rotation",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "KWVA",
+      "country": "United States · Eugene, OR (college)",
+      "track": "Official Electronic EP",
+      "source": "NACC report: added 21 April 2025",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "WMUL, WSOE, WWUH, KRUX, CFRU, CHMR, CJUM/UMFM, WIUP, WAHS, M3 Radio",
+      "country": "United States and Canada (college and digital)",
+      "track": "Official Electronic EP",
+      "source": "NACC reports: added between 8 and 22 April 2025",
+      "verified": true,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "Formula Indie (European Indie Music Network)",
+      "country": "Europe",
+      "track": "Dancing in the Dark, Never Let You Go, Don't Waste My Time, Lets Dance and others",
+      "url": "https://euroindiemusic.info/2025/12/22/formula-indie-schedule-from-22nd-28th-to-december/",
+      "source": "Show schedule",
+      "verified": true,
+      "kind": "Internet radio"
+    },
+    {
+      "station": "Celtica Radio",
+      "country": "United Kingdom",
+      "track": "Featured artist (playlist update, May 2026)",
+      "url": "https://celticaradio.com/playlist.html",
+      "source": "Station playlist page",
+      "verified": true,
+      "kind": "Internet radio"
+    },
+    {
+      "station": "Puls FM Borås and Puls FM Varberg",
+      "country": "Sweden",
+      "track": "—",
+      "source": "WARM monitoring (about 200 spins, artist-reported); station log to be added",
+      "verified": false,
+      "public": false,
+      "kind": "College radio add (NACC)"
+    },
+    {
+      "station": "The Sound Lab, Click Your Radio Hits, MGZC Radio",
+      "country": "UK, Canada, USA",
+      "track": "—",
+      "source": "Station logs to be added",
+      "verified": false,
+      "public": false,
+      "kind": "College radio add (NACC)"
     }
-   ]
-  }
- ],
- "bio": [
-  "CR Srikanth, also known as Ravi Chandra Srikanth Cherukupalli, is a composer, recording artist, writer of literary fiction and builder of tools for musical creation. He works across all four, and treats them as one practice: different ways for the same imagination to take form.",
-  "As a composer he works between traditions. His musical foundation is in Western, Carnatic and Hindustani music, and all three run through his writing. Selected score sheets are free on IMSLP, the International Music Score Library Project, and in spring 2026 his piano works were performed at the University of Rhode Island Composers’ Concert, where he was the guest composer. He completed Berklee Online’s Music Composition for Film and TV 2 and is a registered ASCAP composer and publisher.",
-  "As a recording artist he created VS Pop™, short for Very Smooth Pop: songs that join pop songwriting and electronic production to cinematic textures and orchestral colour. VS Pop™ releases are distributed worldwide, have been played on college, community and FM radio in several countries, and have appeared on independent charts.",
-  "As an author he writes literary fiction about memory, family, identity, moral choice and the passage of time. He has published short stories in The Hamilton Stone Review, Half and One and The Thieving Magpie. His story “The Attic Record” was nominated for the 2026 Pushcart Prize, and his story “Souls Festival” took first place in the Writory International Story Contest. His books, published in 2026, include the collection Tales from Bellavere and Lindenfeld, the novella The Debt of the Fifth Month, and the novels August 18th, GOTTESGABE, Kamil &amp; Hassan Drama Company and The House on the Hill Above the River. Several of them share towns and families, so they can be read as one connected world.",
-  "As an innovator he builds the tools he wants as a composer. A software architect by profession, he has spent years on algorithmic composition, counterpoint and raga engines, and now on CuTTI: CuTTI Studio, an assistant arranger that turns a brief or a score into a ready-to-work session in the DAW, CuTTI Score, which turns printed music into editable, playable scores, and CuTTI Wave, a wavetable synth. All three are in private beta, and all rest on one principle: the composer stays in charge."
- ],
- "dimensions": [
-  {
-   "title": "The Composer",
-   "text": "A guest-composer concert at the University of Rhode Island in 2026, and free score sheets on IMSLP.",
-   "href": "/music/compositions/",
-   "cta": "Score sheets"
-  },
-  {
-   "title": "The Recording Artist",
-   "text": "VS Pop™, Very Smooth Pop: contemporary songs with cinematic textures and orchestral colour, distributed on the major platforms.",
-   "href": "/music/",
-   "cta": "Listen to VS Pop™"
-  },
-  {
-   "title": "The Author",
-   "text": "Literary fiction in independent magazines, a story collection, a novella and novels, many of them set in the same imagined towns.",
-   "href": "/books/",
-   "cta": "Books &amp; stories"
-  },
-  {
-   "title": "The Innovator",
-   "text": "CuTTI Studio, CuTTI Score and CuTTI Wave: private studio tools that take on the drudgery between an idea and a working session.",
-   "href": "/innovations/",
-   "cta": "The innovations"
-  }
- ],
- "privacy": [
-  "This website is run by CR Srikanth. It does not use advertising, analytics or tracking cookies.",
-  "If you use the contact form, your name, email address and message are sent by email to CR Srikanth so that he can reply. They are not shared with anyone else, sold or used for marketing, and they are deleted when they are no longer needed for the conversation.",
-  "Videos and Spotify players are shown as still images and buttons until you choose to play. Only then does your browser load the player from YouTube (youtube-nocookie.com) or Spotify, under their own privacy policies. Links to streaming services, bookstores and magazines take you to those sites, which have their own policies.",
-  "Fonts are loaded from Google Fonts. To ask what information is held about you, or to have it deleted, email crs.07@crsrikanth.com."
- ],
- "news": [
-  {
-   "text": "“Snakes in the Backyard” is out now in The Thieving Magpie, Issue 36.",
-   "url": "https://thievingmagpie.org/cr-srikanth-fiction/",
-   "cta": "Read it"
-  },
-  {
-   "text": "“The Attic Record” has been nominated for the 2026 Pushcart Prize.",
-   "url": "/recognition/",
-   "cta": "Details"
-  },
-  {
-   "text": "CuTTI Wave, the synth, is planned for general sale in early 2027.",
-   "url": "/innovations/cutti-wave/",
-   "cta": "Details"
-  }
- ],
- "highlights": {
-  "year": "2026",
-  "groups": [
-   {
-    "title": "Music",
-    "items": [
-     {
-      "html": "Spotify Local Pulse, San José, Costa Rica: “Lets Dance (VS Pop™)” charted at #89, week of 1 January 2026.",
-      "url": "/recognition/radio-charts/#san-jose"
-     },
-     {
-      "html": "Euro Indie Music Chart: “Lets Dance (VS Pop™)” reached #6, 17 February 2026.",
-      "url": "https://euroindiemusic.info/2026/02/17/euro-indie-music-chart-week-6-26/"
-     },
-     {
-      "html": "Guest composer, University of Rhode Island Composers’ Concert, 25 April 2026."
-     },
-     {
-      "html": "New releases: “Another Day” (VS Pop™, 24 September 2026) and “Beneath the Last Autumn Moon” (instrumental, 4 November 2026).",
-      "url": "/music/"
-     },
-     {
-      "html": "On Spotify: more than 4,400 followers and more than 265,000 plays across the catalogue (public Spotify counts, 26 December 2026)."
-     }
-    ]
-   },
-   {
-    "title": "Writing",
-    "items": [
-     {
-      "html": "Pushcart Prize nominee, 2026: “The Attic Record”, nominated by Half and One."
-     },
-     {
-      "html": "Writory International Story Contest, first place: “Souls Festival”, scoring 99.23 out of 100, December 2026.",
-      "url": "https://writoryofficial.com/winning-stories"
-     },
-     {
-      "html": "Published: “Wheat for the Living”, The Hamilton Stone Review, Issue 54 (Spring 2026); “The Attic Record”, Half and One (10 October 2026); “Snakes in the Backyard”, The Thieving Magpie, Issue 36 (21 December 2026).",
-      "url": "/books/#published"
-     }
-    ]
-   }
+  ],
+  "metrics": [
+    {
+      "value": "57",
+      "label": "Mediabase-tracked spins of Dancing in the Dark on WCPY-FM Chicago in 16 days",
+      "source": "Mediabase Song Analysis Report, 18 Apr to 3 May 2025"
+    },
+    {
+      "value": "19",
+      "label": "NACC-reporting college stations that added the Official Electronic EP in April 2025",
+      "source": "Planetary Group NACC reports, 9 to 30 April 2025"
+    },
+    {
+      "value": "3",
+      "label": "college stations in medium rotation by 30 April 2025: WDWN, WSUW, KXSU",
+      "source": "Planetary Group NACC report, 30 April 2025"
+    },
+    {
+      "value": "2,000+",
+      "label": "international radio plays reported by WARM over 12 months, across 40 countries",
+      "source": "Artist-reported · WARM",
+      "public": false
+    }
+  ],
+  "pressGroups": [
+    {
+      "id": "journalism",
+      "kicker": "Music journalism",
+      "title": "Reviews and Features",
+      "items": [
+        {
+          "outlet": "EARMILK",
+          "title": "CR Srikanth lights up the night with “Dancing in the Dark - VS Pop™”",
+          "type": "Feature",
+          "date": "9 May 2025",
+          "url": "https://earmilk.com/2025/05/09/cr-srikanth-lights-up-the-night-with-dancing-in-the-dark-vs-pop/"
+        },
+        {
+          "outlet": "Notion",
+          "title": "‘Dancing in the Dark – VS Pop™’ by CR Srikanth",
+          "type": "Review",
+          "date": "14 May 2025",
+          "url": "https://notion.online/dancing-in-the-dark-vs-pop-by-cr-srikanth/"
+        }
+      ]
+    },
+    {
+      "id": "interviews",
+      "kicker": "Interviews &amp; podcasts",
+      "title": "In Conversation",
+      "items": [
+        {
+          "outlet": "European Indie Music Network",
+          "title": "Formula Indie Sessions: Interview with CR Srikanth",
+          "type": "Written interview",
+          "date": "29 May 2026",
+          "url": "https://euroindiemusic.info/2026/05/29/formula-indie-sessions-interview-with-cr-srikanth/"
+        },
+        {
+          "outlet": "VHC (Vibes, History & Culture)",
+          "title": "C.R. Srikanth",
+          "type": "Podcast · 23 min · a musical journey and the history of Indian music",
+          "date": "9 May 2026",
+          "url": "https://podcasts.apple.com/us/podcast/c-r-srikanth/id1690380829?i=1000766959051",
+          "more": [
+            {
+              "label": "Podbean",
+              "url": "https://kevinwashington142.podbean.com/e/cr-srikanth/"
+            }
+          ]
+        },
+        {
+          "outlet": "Phantom Electric Ghost",
+          "title": "Bridging Western & Indian Classical Music: VS Pop™ Orchestral Thinking",
+          "type": "Podcast · 59 min",
+          "date": "8 Mar 2026",
+          "url": "https://podcasts.apple.com/us/podcast/bridging-western-indian-classical-music-w-srikanth/id1378715234?i=1000753927672",
+          "more": [
+            {
+              "label": "Spotify",
+              "url": "https://creators.spotify.com/pod/profile/phantom-electric/episodes/Bridging-Western--Indian-Classical-Music-w-Srikanth-Chary--VS-Pop-Orchestral-Thinking-e3g4fu8"
+            },
+            {
+              "label": "YouTube",
+              "url": "https://www.youtube.com/watch?v=Zg2aS9DRZ_c"
+            }
+          ]
+        },
+        {
+          "outlet": "EyeOnPop",
+          "title": "Exclusive Interview with CR Srikanth",
+          "type": "Interview",
+          "date": "5 Mar 2026",
+          "url": "https://eyeonpop.com/detail/6124/Exclusive-Interview-with-CR-Srikanth"
+        },
+        {
+          "outlet": "Vigilantes Radio Live!",
+          "title": "The CR Srikanth Interview",
+          "type": "Podcast · 34 min",
+          "date": "20 Feb 2026",
+          "url": "https://podcasts.apple.com/us/podcast/the-cr-srikanth-interview/id1214723015?i=1000751788081",
+          "more": [
+            {
+              "label": "Spotify",
+              "url": "https://open.spotify.com/episode/6Rs91dSbgFGKtT0xi8a371"
+            },
+            {
+              "label": "iHeart",
+              "url": "https://www.iheart.com/podcast/966-vigilantes-radio-live-29999229/episode/the-cr-srikanth-interview-324940381/"
+            },
+            {
+              "label": "Spreaker",
+              "url": "https://www.spreaker.com/episode/the-cr-srikanth-interview--70294655"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "literary",
+      "kicker": "Literary publications",
+      "title": "Fiction in Independent Magazines",
+      "items": [
+        {
+          "outlet": "The Thieving Magpie",
+          "title": "Snakes in the Backyard",
+          "type": "Short story · Issue 36",
+          "date": "21 Dec 2026",
+          "url": "https://thievingmagpie.org/cr-srikanth-fiction/"
+        },
+        {
+          "outlet": "Half and One",
+          "title": "The Attic Record",
+          "type": "Short story",
+          "date": "10 Oct 2026",
+          "url": "https://halfandone.com/the-attic-record/"
+        },
+        {
+          "outlet": "The Hamilton Stone Review",
+          "title": "Wheat for the Living",
+          "type": "Short story · Issue 54",
+          "date": "Spring 2026",
+          "url": "https://www.hamiltonstone.org/hsr54prose.html#srikanth"
+        }
+      ]
+    }
+  ],
+  "bio": [
+    "CR Srikanth, also known as Ravi Chandra Srikanth Cherukupalli, is a composer, recording artist, writer of literary fiction and builder of tools for musical creation. He works across all four, and treats them as one practice: different ways for the same imagination to take form.",
+    "As a composer he works between traditions. His musical foundation is in Western, Carnatic and Hindustani music, and all three run through his writing. Selected score sheets are free on IMSLP, the International Music Score Library Project, and in spring 2026 his piano works were performed at the University of Rhode Island Composers’ Concert, where he was the guest composer. He completed Berklee Online’s Music Composition for Film and TV 2 and is a registered ASCAP composer and publisher.",
+    "As a recording artist he created VS Pop™, short for Very Smooth Pop: songs that join pop songwriting and electronic production to cinematic textures and orchestral colour. VS Pop™ releases are distributed worldwide, have been played on college, community and FM radio in several countries, and have appeared on independent charts.",
+    "As an author he writes literary fiction about memory, family, identity, moral choice and the passage of time. He has published short stories in The Hamilton Stone Review, Half and One and The Thieving Magpie. His story “The Attic Record” was nominated for the 2026 Pushcart Prize, and his story “Souls Festival” took first place in the Writory International Story Contest. His books, published in 2026, include the collection Tales from Bellavere and Lindenfeld, the novella The Debt of the Fifth Month, and the novels August 18th, GOTTESGABE, Kamil &amp; Hassan Drama Company and The House on the Hill Above the River. Several of them share towns and families, so they can be read as one connected world.",
+    "As an innovator he builds the tools he wants as a composer. A software architect by profession, he has spent years on algorithmic composition, counterpoint and raga engines, and now on CuTTI: CuTTI Studio, an assistant arranger that turns a brief or a score into a ready-to-work session in the DAW, CuTTI Score, which turns printed music into editable, playable scores, and CuTTI Wave, a wavetable synth. All three are in private beta, and all rest on one principle: the composer stays in charge."
+  ],
+  "dimensions": [
+    {
+      "title": "The Composer",
+      "text": "A guest-composer concert at the University of Rhode Island in 2026, and free score sheets on IMSLP.",
+      "href": "/music/compositions/",
+      "cta": "Score sheets"
+    },
+    {
+      "title": "The Recording Artist",
+      "text": "VS Pop™, Very Smooth Pop: contemporary songs with cinematic textures and orchestral colour, distributed on the major platforms.",
+      "href": "/music/",
+      "cta": "Listen to VS Pop™"
+    },
+    {
+      "title": "The Author",
+      "text": "Literary fiction in independent magazines, a story collection, a novella and novels, many of them set in the same imagined towns.",
+      "href": "/books/",
+      "cta": "Books &amp; stories"
+    },
+    {
+      "title": "The Innovator",
+      "text": "CuTTI Studio, CuTTI Score and CuTTI Wave: private studio tools that take on the drudgery between an idea and a working session.",
+      "href": "/innovations/",
+      "cta": "The innovations"
+    }
+  ],
+  "privacy": [
+    "This website is run by CR Srikanth. It does not use advertising, analytics or tracking cookies.",
+    "If you use the contact form, your name, email address and message are sent by email to CR Srikanth so that he can reply. They are not shared with anyone else, sold or used for marketing, and they are deleted when they are no longer needed for the conversation.",
+    "Videos and Spotify players are shown as still images and buttons until you choose to play. Only then does your browser load the player from YouTube (youtube-nocookie.com) or Spotify, under their own privacy policies. Links to streaming services, bookstores and magazines take you to those sites, which have their own policies.",
+    "Fonts are loaded from Google Fonts. To ask what information is held about you, or to have it deleted, email crs.07@crsrikanth.com."
+  ],
+  "news": [
+    {
+      "text": "“Snakes in the Backyard” is out now in The Thieving Magpie, Issue 36.",
+      "url": "https://thievingmagpie.org/cr-srikanth-fiction/",
+      "cta": "Read it"
+    },
+    {
+      "text": "“The Attic Record” has been nominated for the 2026 Pushcart Prize.",
+      "url": "/recognition/",
+      "cta": "Details"
+    },
+    {
+      "text": "CuTTI Wave, the synth, is planned for general sale in early 2027.",
+      "url": "/innovations/cutti-wave/",
+      "cta": "Details"
+    }
   ]
- }
 }

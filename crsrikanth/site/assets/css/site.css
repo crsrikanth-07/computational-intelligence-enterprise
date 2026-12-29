@@ -605,3 +605,6 @@ select.input option { background: var(--night); }
 .chart-record__shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule-2); border-radius: var(--radius); }
 .chart-record__shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
 .chart-record__shot figcaption em { font-style: italic; }
+
+.milestone--lead h3 { font-size: clamp(30px, 3.4vw, 44px); }
+.milestone--lead p { font-size: 1.06em; }
