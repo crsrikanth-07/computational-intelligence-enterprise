@@ -82,7 +82,7 @@ get_header();
   <div class="wrap">
 
     <p class="kicker">Music</p>
-    <h1>A Composer’s Imagination. A <em>Producer’s</em> Sound.</h1>
+    <h1>Songs, Instrumentals and <em>Score Sheets</em>.</h1>
     <p class="lead">The songs of VS Pop™, plus a concert, a few videos and free score sheets.</p>
     <div class="btn-row"><a class="btn btn--gold" href="#vs-pop">VS Pop™</a><a class="btn btn--ghost" href="#scores">Concert &amp; scores</a></div>
   </div>

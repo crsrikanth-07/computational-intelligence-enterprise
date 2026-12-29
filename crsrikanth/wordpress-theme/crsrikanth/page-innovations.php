@@ -82,7 +82,7 @@ get_header();
   <div class="wrap">
 
     <p class="kicker">Innovation in music creation</p>
-    <h1>Where Technology Meets <em>Musical Imagination</em>.</h1>
+    <h1>Tools for <em>Musicians</em>.</h1>
     <p class="lead">CuTTI is a set of tools built by CR Srikanth for his own composing, with SVLS LABS LLP. They do not replace the composer. They take on the drudgery between an idea and a session you can work in, so more of the time goes into the music itself.</p>
     <div class="btn-row"><a class="btn btn--violet" href="/innovations/cutti-studio/">CuTTI Studio</a><a class="btn btn--ghost" href="/innovations/cutti-score/">CuTTI Score</a><a class="btn btn--ghost" href="/innovations/cutti-wave/">CuTTI Wave</a></div>
   </div>
